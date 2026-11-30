@@ -1,3 +1,5 @@
+'use client';
+
 import {
   CURRENCY_CONFIG,
   CurrencyCode,

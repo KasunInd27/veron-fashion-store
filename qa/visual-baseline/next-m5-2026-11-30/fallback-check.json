@@ -1,0 +1,180 @@
+{
+  "capturedAt": "2026-11-30T18:43:56.902Z",
+  "baseUrl": "http://127.0.0.1:3000",
+  "blocked": [
+    {
+      "name": "product card (SSR image)",
+      "url": "/images/products/bonded-trench-coat/primary.webp",
+      "alt": "Bonded Technical Trench Coat"
+    },
+    {
+      "name": "brand story (SSR image)",
+      "url": "/images/brand/brand-story-atelier.webp"
+    }
+  ],
+  "summary": {
+    "total": 6,
+    "passed": 6
+  },
+  "checks": [
+    {
+      "name": "blocked images are no longer rendered as <img>",
+      "ok": true,
+      "remaining": []
+    },
+    {
+      "name": "a branded placeholder replaces each blocked image",
+      "ok": true,
+      "placeholders": [
+        {
+          "label": "Bonded Technical Trench Coat in Soft Sand",
+          "text": "Bonded Trench Coat",
+          "w": 316,
+          "h": 421
+        },
+        {
+          "label": "VÉRON atelier designer draping heavy raw ivory silk on a sculptural dress form in sunlit studio",
+          "text": "VÉRON Paris Atelier",
+          "w": 769,
+          "h": 576
+        }
+      ]
+    },
+    {
+      "name": "placeholder for the product card keeps its alt text as aria-label",
+      "ok": true,
+      "placeholders": [
+        {
+          "label": "Bonded Technical Trench Coat in Soft Sand",
+          "text": "Bonded Trench Coat",
+          "w": 316,
+          "h": 421
+        },
+        {
+          "label": "VÉRON atelier designer draping heavy raw ivory silk on a sculptural dress form in sunlit studio",
+          "text": "VÉRON Paris Atelier",
+          "w": 769,
+          "h": 576
+        }
+      ]
+    },
+    {
+      "name": "placeholders have a non-zero box (layout preserved)",
+      "ok": true,
+      "placeholders": [
+        {
+          "label": "Bonded Technical Trench Coat in Soft Sand",
+          "text": "Bonded Trench Coat",
+          "w": 316,
+          "h": 421
+        },
+        {
+          "label": "VÉRON atelier designer draping heavy raw ivory silk on a sculptural dress form in sunlit studio",
+          "text": "VÉRON Paris Atelier",
+          "w": 769,
+          "h": 576
+        }
+      ]
+    },
+    {
+      "name": "every other image still loads",
+      "ok": true,
+      "failed": []
+    },
+    {
+      "name": "no JavaScript errors or hydration warnings",
+      "ok": true,
+      "consoleErrors": []
+    }
+  ],
+  "state": {
+    "placeholders": [
+      {
+        "label": "Bonded Technical Trench Coat in Soft Sand",
+        "text": "Bonded Trench Coat",
+        "w": 316,
+        "h": 421
+      },
+      {
+        "label": "VÉRON atelier designer draping heavy raw ivory silk on a sculptural dress form in sunlit studio",
+        "text": "VÉRON Paris Atelier",
+        "w": 769,
+        "h": 576
+      }
+    ],
+    "imgs": [
+      {
+        "src": "/images/hero/hero-01-architectural-form.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/hero/hero-02-street-culture.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/hero/hero-03-edition-04.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/collections/collection-women.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/collections/collection-men.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/collections/collection-new-arrivals.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/products/bonded-trench-coat/detail.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/products/cropped-studio-blazer/primary.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/products/cropped-studio-blazer/detail.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/products/ribbed-merino-silk-knit/primary.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/products/ribbed-merino-silk-knit/detail.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/products/pleated-poplin-trousers/primary.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/products/pleated-poplin-trousers/detail.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/atelier/fabric-sculpture.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/lookbook/look-01-paris-arcade.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/lookbook/look-02-milan-workshop.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/lookbook/look-03-seoul-showroom.webp",
+        "ok": true
+      },
+      {
+        "src": "/images/lookbook/look-04-paris-atelier.webp",
+        "ok": true
+      }
+    ]
+  }
+}

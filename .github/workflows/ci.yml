@@ -37,6 +37,9 @@ jobs:
         run: npm ci
 
       - name: TypeScript validation
+        run: npm run typecheck
+
+      - name: ESLint
         run: npm run lint
 
       - name: Production build

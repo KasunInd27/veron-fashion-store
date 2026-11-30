@@ -1,3 +1,5 @@
+'use client';
+
 import { useEffect, useState } from 'react';
 import {
   CurrencyCode,
@@ -80,6 +82,8 @@ export function BagDrawer({
 
   const handleCheckoutSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    // False positive: this runs only in the submit event handler, never during render.
+    // eslint-disable-next-line react-hooks/purity
     const orderNumber = `VRN-${Math.floor(4000 + Math.random() * 5000)}`;
     const summary = resolvedItems
       .map((i) => `${i.quantity}× ${i.product.name} (${i.size})`)
@@ -439,6 +443,9 @@ export function ProductModal({
 
   useEffect(() => {
     if (product) {
+      // Resets the selection whenever a product opens. Kept as-is in M5 to preserve
+      // modal behaviour; moving this reset out of the effect is a follow-up refactor.
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setSelectedColor(initialColor || product.swatches[0]?.name || product.defaultColorLabel);
       setSelectedSize(product.sizes.includes('M') ? 'M' : product.sizes[0]);
       setViewMode('primary');

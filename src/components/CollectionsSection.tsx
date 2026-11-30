@@ -45,7 +45,7 @@ export function CollectionsSection({ onSelectCollection }: CollectionsSectionPro
           <div className="aspect-[3/4] overflow-hidden">
             <ResilientImage
               src={COLLECTION_IMAGES.women}
-              alt="Womenswear collection featuring sculpted asymmetrical draped silk-poplin dress in warm ivory and terracotta"
+              alt="Womenswear collection: model in an ivory ribbed crop top, oversized sand jacket and brown cargo trousers against a sunlit concrete wall"
               fallbackLabel="01 / Women · Draped Geometry"
               className="w-full h-full object-cover transition-transform duration-image-reveal ease-image-reveal group-hover:scale-[1.03]"
             />
@@ -77,7 +77,7 @@ export function CollectionsSection({ onSelectCollection }: CollectionsSectionPro
               <div className="aspect-[3/4] overflow-hidden">
                 <ResilientImage
                   src={COLLECTION_IMAGES.men}
-                  alt="Menswear collection featuring cropped charcoal technical wool jacket and wide pleated sand trousers"
+                  alt="Menswear collection: model in a black overshirt, white VÉRON tee and sand pleated trousers against a limestone wall"
                   fallbackLabel="02 / Men · Modular Utility"
                   className="w-full h-full object-cover transition-transform duration-image-reveal ease-image-reveal group-hover:scale-[1.03]"
                 />
@@ -120,7 +120,7 @@ export function CollectionsSection({ onSelectCollection }: CollectionsSectionPro
             <div className="aspect-[16/9] overflow-hidden">
               <ResilientImage
                 src={COLLECTION_IMAGES.newArrivals}
-                alt="New Arrivals capsule showcasing bonded nylon outerwear in warm sand and ivory beside travertine plinth"
+                alt="New Arrivals: two models seated on stone steps in oversized brown and ivory VÉRON hoodies with wide-leg trousers"
                 fallbackLabel="03 / New Arrivals · Edition 04"
                 className="w-full h-full object-cover transition-transform duration-image-reveal ease-image-reveal group-hover:scale-[1.03]"
               />

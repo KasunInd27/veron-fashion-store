@@ -96,9 +96,8 @@ export const HERO_SLIDES: HeroSlide[] = [
     secondaryText: 'Shop Now',
     secondaryHref: '#featured',
     ringLabel: '3D Atelier · Edition 04',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAMWoz8FRKk7mF9AoXD5yp0xBYwh6AqvzKn-WIljTP3CPVsc1epaX_vqF1au2iSo8pHTAC88MowqHNPreSORgrBkafSUTTd-HOkODGEn9UI66ZdO84KRV9N-Yv8ZhvCtnTrLh4B2o-hB4JJHU9cC28fBnd8QejuLje3rcSr_Fn2UYtx0SFoN8qQWGi9WzxWD8ytvVlVzjGPgEiNNrLVYauC4MREUutsJomWVcgp2_xg6F9aqWROClLVpYrGkw',
-    alt: 'Slide 01 Architectural Form: male and female models in structured sand technical trench coats inside a sunlit limestone studio',
+    image: '/images/hero/hero-01-architectural-form.webp',
+    alt: 'Slide 01 Architectural Form: two models outside the stone VÉRON flagship, one in a dark utility jacket over a sand hoodie and cargo trousers, the other in a black cropped tank, bomber and cargo trousers',
   },
   {
     id: 1,
@@ -112,9 +111,8 @@ export const HERO_SLIDES: HeroSlide[] = [
     secondaryText: 'Shop Capsule',
     secondaryHref: '#featured',
     ringLabel: '3D Knit · Capsule 02',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDkEnuLUt4C35mCcm5AaMJe-DPPX2gQlifiqHI2XWdKL3FEzwoDSMQUCNk26e99-SVXKwUCep-vNlCXXBIJ-A9kmf8YO9HIYdzYMBQVOGgeE3ULe0PRnj9NzOfgCXvgw3zqwlqSvt6qpz4NPNoRpO4HmB2uozaP_qsp-89LmucYuzMtSQJxazK90QpNDYDvxqX_Wl4QZwfzcAP1zLCrELTJf4shTYI6lWjdJohshQ8JbHZ1dKmigw',
-    alt: 'Slide 02 Modern Street Culture: male and female models in cropped technical blousons and wide-leg utility trousers in a travertine courtyard',
+    image: '/images/hero/hero-02-street-culture.webp',
+    alt: 'Slide 02 Modern Street Culture: two models against a sunlit concrete wall bearing the VÉRON logo, one in a black bomber and cargo trousers, the other in an ivory overshirt, cropped top and wide-leg cargo trousers',
   },
   {
     id: 2,
@@ -128,23 +126,17 @@ export const HERO_SLIDES: HeroSlide[] = [
     secondaryText: '3D Atelier',
     secondaryHref: '#immersive-3d',
     ringLabel: '3D Drape · New Season',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrChpgfbFR0NI0BtjdCY8t4iEb9K_wn5wgqY_SGyxF3zdJlz3tTdQ8Oi3ffqO96irDM3ZpHzl4bbLlLfsxuVtQN229Zz0zgkaPDExB6aAjDKK9v1fFK8Gz2fPazd2PhVP9d-lw4cU_m26zDSSqeTbqkfSrEczvKk9K4gd0Da82QeSoSVwlnMfm0RrDEz1EIDgTs0u4_PeT2TBYbCNdkKDn5BG2seFKhV0PK-eaIszc7GIq8_x3E3zA',
-    alt: 'Slide 03 Edition 04: models in dynamic editorial poses wearing sculpted ivory silk outerwear and wool tailoring',
+    image: '/images/hero/hero-03-edition-04.webp',
+    alt: 'Slide 03 Edition 04: two models seated on sunlit stone steps beside the VÉRON sign, one in a black chunky knit, the other in an ivory half-zip with wide-leg trousers',
   },
 ];
 
 export const COLLECTION_IMAGES = {
-  women:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCIFjZA-L2LW98r0Lfqamyw35mgiJhm18MmqQTsuCschqgF95vDarR_IhtKMnrdbHZLntC8uuQ18pvyQAksTgkHQR2nXQ17CoNxotdSw7kv4gBggMVAQLCGyjaGLUf1EUIGTAcF1zMZJ7YagZtRClcvgV834-xh1OIb9Ix5zDoGjDXxw6oOj3fJJ5gANNoGUEt1ILZc8C1sFCpxqqo1RVmBwxhJMM5WggVX1Y-qE-cTcsm4lVljjay3do0',
-  men:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCWDrTtYJHDOmp4rzPEcesRj2FgzcbmwRfrsXJUSazxhY1Gr7OYuk9Bi6bX6QE0Jd9Y_rvd1b1nlZbUqBy4DJmLcOZTzMQi8HhwbNehxYwVNRgxwdjZ1bGMfHxEMfVUwHPlLcCKeV5gu_L-YTx0T6pO5VgrTJBsi7lIb-sHuIaPqzRiz7_KAnjg6qzyAzsGhsmOweQ9qezxKPllTXhBNTQUTdq9WRv_Vy3YfhhpWDMrGy5-mD8x58qz',
-  newArrivals:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAU74bJ6EtaE1eD40FMrtUDed4sMPtcClCs5Fmi_5TfSKbqvwl3ucjWctlwxiUuLgxqYg2D7pUYIfmE0QbhxGJvWkP7PAFzK8rGVQRh4ahS0gllIqagEFFFe4g4wUBaE691z9xgh24OoNJVuvd7q-WHVkbDncKv1yfcGHXQVYM3OH29wxHi8pghOd_Z1yOMKiCKH669ouMgI1mLOiFJdr2ecmCnFrwfBmAzvwZPf7fh5WQh6FFo6e7lDsouRaI1bSTO',
-  brandStory:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDH6KXwuwoktI7WmSYVocqvS1fetC67j6Vnr0yuC1BHsNMxykeXu5WtDWFusJorNLNOxpe2cDfxBxYKIdxB7l8_0l7bcqclypycEf0nMuW2pJONTEk6hcpFIUPXIz8TeuA1uPqNGX5xVTzYtiBj04y8LB0FevrooFIvSZpcmuqZn1bIZw-_nTm6445qq0EGk4dehqUBCQ5JvHTRnHiNinsJl5UaFzOf5WMNuMKEBJZEbs6X8A',
-  sculpture3d:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC1WWcyOcG1p6UhQNaPE1uFTeiLAOVkOw0IlOObwhS0eu1h3hf1j7jSPuldJK5L0OiYDPOkS_KfR-pkuvMRAgBhaB9rYqJx_Stt5Dh-DTS29EsAKQlqwKUkRxjwiVzvjoN5XhUilIGUqTNPc2RJzXmIl_-eocDs2qd-VUfr7gClAkEOsDaOn5YPVJDlldJaKMciPPL1ANbe8GXtvkRAX9sy4bybp-atv-yCVhOtGD6crEr7fJPC',
+  women: '/images/collections/collection-women.webp',
+  men: '/images/collections/collection-men.webp',
+  newArrivals: '/images/collections/collection-new-arrivals.webp',
+  brandStory: '/images/brand/brand-story-atelier.webp',
+  sculpture3d: '/images/atelier/fabric-sculpture.webp',
 };
 
 export const PRODUCTS: ProductItem[] = [
@@ -157,12 +149,10 @@ export const PRODUCTS: ProductItem[] = [
     badge: 'New Arrival',
     category: ['Women', 'Men', 'New Arrivals'],
     capsule: 'monolith',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDN06oTrwwH3HHTjqI83CfkCuk4FsqnRMFiVIRpYnh2l7Bu2xGaaBznrlkUoc3m8b1QHExz-QBM58ATutfJcSEH9ZJ_Y4O4oAcmpr_zZ1qoRgzQqxtM7vQZ3IdbPty1bjhKQ1cKYvmDuSdziLswUSeAAN02nQgM_PUiXpGwuQeORxEoO5HlLvgB9Yb7OoRSaa3Vs3e84fybXwLioL_gwzF5d9ptAVjOtN2UsAyy6sWHjQKuUnyWCqoO',
-    altImage:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCX-Pxi6BIm6bGS6OhdmymXIotk5iE63sORr2yzTkbEfbLm15lGnXhnmZt7msnP8MzI2ow-qIl5Br2K2jO409AeNcJd7FufFgz5OAzutxP9VMJ6LAkmDivAgS3pj_v15nuH8aOG1NiZ4sO-mISbz8Sf-YGBs-1rcxpI4CRrZ50Tq0uTXi4QiaoJAn-oR866yEySTN54M79xS79pwqg-vclt8f4ezZol62jZVyHMyewFwhctb39_MLKlM6kG',
+    image: '/images/products/bonded-trench-coat/primary.webp',
+    altImage: '/images/products/bonded-trench-coat/detail.webp',
     alt: 'Bonded Technical Trench Coat in Soft Sand',
-    altDetail: 'Bonded Technical Trench Coat back and storm flap detail',
+    altDetail: 'Bonded Technical Trench Coat in Soft Sand, back view with storm flap, centre vent and tied belt',
     swatches: [
       { name: 'Soft Sand', className: 'bg-soft-sand', hex: '#E8E2D9' },
       { name: 'Deep Charcoal', className: 'bg-deep-charcoal', hex: '#252525' },
@@ -183,10 +173,8 @@ export const PRODUCTS: ProductItem[] = [
     badge: 'Best Seller',
     category: ['Men', 'Women'],
     capsule: 'street-tailoring',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDaBwKuBuekSkLX5Of1uD7vlJaAIo1mhYLRLLq6XoopPf3oVvWrK9p0N7KP84wKyHej4-yCVI8mxQQPGXNbYsmQfmXfMMe1eFynkJtwJi-iYEA33NPmqhHO0aUFa85OD4LVcnxo0H1EMwYOLS4W2VDYx7ueoaYVt4Ms1LjVA1bGjtMgCMMjiw3cHtPq4pTzVeBWRSnENNz_PmmTvautljHq9-jz--S0-j2VAO_3A-EACoAc_ChhX4zy',
-    altImage:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDW5GQBLh_AQw-akGgdk6dg-p4QSYGkKJbAOV_Cs3jhljihzySc7k_4fhJ6UnX3qoFlo73Y7yLAHW6XtXf6-fHmsTROvx7NMofxhuu9WU_46piFJXmsANJ70VGFiqsZ5rBbdA4FCTw4eAFKf3Bf918AFaTNtf_PWEIsSq8seyzZHuUoo7u-xJPZg1pkn7UPGszaNPP_qfdn3ErQSIm6USieb0Yms6Eu7c-ZMpHBhEaDjYN61Sn3Ogl6OvoJVw',
+    image: '/images/products/cropped-studio-blazer/primary.webp',
+    altImage: '/images/products/cropped-studio-blazer/detail.webp',
     alt: 'Cropped Architectural Blazer in Deep Charcoal',
     altDetail: 'Cropped Architectural Blazer open styling detail',
     swatches: [
@@ -208,10 +196,8 @@ export const PRODUCTS: ProductItem[] = [
     badge: 'New Arrival',
     category: ['Women', 'New Arrivals'],
     capsule: 'silk-knit',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDt_AULHCfAPxQBlVVMCJObe6gNVVcMzn-N3ArggmcosuThI91vlxs9Y3SdsCNz3Swv5WMmTQxZQ5gjyw0m04giNoRf6pwSfror464yZNZN8v-FFPwbwpwSXdvCkqorGw2W-c4E_LOzO7uAJE7bFHU9fs1CGTCvT7RkUvOqY3eH_SNnPI-1zi_DSA5fcXIKG4zJjOa4fDzujyrMxOe6_jTuwRxaeegavUC0PM_ESy08pqfdKmE',
-    altImage:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBzTkxcDw5NhuC9FazaJ15WW05DZUihpdUlH_mtxlhPZZfVJretGP8s-yZYhHDvov7ybVfrIFdyLNvCsYsY0PmwbeNeT_9Wt-ItWQbCJjeePXCkH2wSdnA5ycHieTc0Ec0DdB_e4q89x_ikYkBDs2ql56mjuv9dvPF9H011OGfU-SlyTWSrpxPkGjTxZXnncNdlcDufuVl0S_nUo3Myp0F5yFAp-066TZrVFdnzKU9hOnRPpQ93hCYcwV8',
+    image: '/images/products/ribbed-merino-silk-knit/primary.webp',
+    altImage: '/images/products/ribbed-merino-silk-knit/detail.webp',
     alt: 'Sculpted Ribbed Merino-Silk Knit in Burnished Terracotta',
     altDetail: 'Sculpted Ribbed Merino-Silk Knit diagonal rib texture close-up',
     swatches: [
@@ -234,10 +220,8 @@ export const PRODUCTS: ProductItem[] = [
     badge: 'Best Seller',
     category: ['Women', 'Men'],
     capsule: 'street-tailoring',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDbx-IemS-AufTnPOIlyHidkGfzRVIp4pYBjcSWmIWYO07Pg6nYYp_vSUhuCkE8ZP0KwyBFrjUIGYo74ly8d2TFHS1JsmX3Sco-KwtxXjj-5btr-cTt-rnZdJlSv7bEigoG73_Z6EpLMelLVnDnQEn4o1okt302oz8Qbok_mGWfHvrR0ch0PhIwW2-Pon0xIS0Je5bwX3jjNz0tlN9hcckRMhgEbmAdg-CNDGS4RG2q9nDRAgh2VKN_eRo',
-    altImage:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAlmxdN4lynQAuHISv2eEIoJM-Mi0rbtsKRDJMRlOKPuOeJTSfzD19stoJjAUq_TRwJzWLmogvfiypOEx8twF0Ceg_bchevvfshBl4aK25SNV6ab5cpBmuQcmCL0-59vm-3UeWf0RgoL7vykiALCt22mXgCNjCCSRSHBan8CidLTuM4eSMT_oHUMWc1geRCzQOQ5AU3jkcyzW7WZUKwJ3CLjwmLhZFxGQYq_Hlp8uzhonZfVZNh3vd_zkzZrmWh',
+    image: '/images/products/pleated-poplin-trousers/primary.webp',
+    altImage: '/images/products/pleated-poplin-trousers/detail.webp',
     alt: 'Wide-Leg Pleated Technical Poplin Trousers in Warm Ivory',
     altDetail: 'Wide-Leg Pleated Technical Poplin Trousers side drape detail',
     swatches: [
@@ -259,9 +243,8 @@ export const PRODUCTS: ProductItem[] = [
     badge: 'Limited Run',
     category: ['Women', 'New Arrivals'],
     capsule: 'edition-04',
-    image: COLLECTION_IMAGES.women,
-    altImage:
-      'https://lh3.googleusercontent.com/aida/ALJJyrChpgfbFR0NI0BtjdCY8t4iEb9K_wn5wgqY_SGyxF3zdJlz3tTdQ8Oi3ffqO96irDM3ZpHzl4bbLlLfsxuVtQN229Zz0zgkaPDExB6aAjDKK9v1fFK8Gz2fPazd2PhVP9d-lw4cU_m26zDSSqeTbqkfSrEczvKk9K4gd0Da82QeSoSVwlnMfm0RrDEz1EIDgTs0u4_PeT2TBYbCNdkKDn5BG2seFKhV0PK-eaIszc7GIq8_x3E3zA',
+    image: '/images/products/draped-silk-atelier-dress/primary.webp',
+    altImage: '/images/products/draped-silk-atelier-dress/detail.webp',
     alt: 'Asymmetrical draped silk-poplin dress in warm ivory and terracotta',
     altDetail: 'Fluid drape silhouette in sunlit movement',
     swatches: [
@@ -283,17 +266,17 @@ export const PRODUCTS: ProductItem[] = [
     badge: 'New Arrival',
     category: ['Men', 'New Arrivals'],
     capsule: 'monolith',
-    image: COLLECTION_IMAGES.men,
-    altImage: COLLECTION_IMAGES.newArrivals,
-    alt: 'Cropped charcoal technical wool jacket and wide pleated sand trousers',
-    altDetail: 'Bonded nylon outerwear in warm sand and ivory',
+    image: '/images/products/modular-utility-blouson/primary.webp',
+    altImage: '/images/products/modular-utility-blouson/detail.webp',
+    alt: 'Modular Utility Blouson in Deep Charcoal: bonded-nylon blouson with ribbed stand collar, raglan sleeves and two large flap bellows pockets',
+    altDetail: 'Modular Utility Blouson close-up: charcoal bonded-nylon flap bellows pocket and gusset, raglan seam and matte gunmetal zip pull',
     swatches: [
       { name: 'Deep Charcoal', className: 'bg-deep-charcoal', hex: '#252525' },
       { name: 'Soft Sand', className: 'bg-soft-sand', hex: '#E8E2D9' },
     ],
     sizes: ['S', 'M', 'L', 'XL'],
     description:
-      'Weather-resistant technical blouson with articulated raglan sleeves, gusseted chest pockets, and anodized matte hardware.',
+      'Weather-resistant technical blouson with articulated raglan sleeves, two large flap bellows pockets running from chest to waist, and matte gunmetal hardware.',
     provenance: 'Japanese Technical Twill · Seoul Pattern Lab',
     featured: false,
   },
@@ -359,9 +342,8 @@ export const SOCIAL_LOOKS: SocialLook[] = [
     handle: '@veron.atelier',
     caption: 'Look 04 — Bonded Trench Coat styled over raw ivory poplin in Place des Vosges.',
     location: 'Paris, 3e Arrondissement',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrA6ACFIisKLIRqHPwYzb7muZqhXS7wVTue8GQxtoUU9xRg0SkaSVaCrtcveCmLU5-9ODk0M_IOy_pDFtyv6mkHcPL-R6HqCE5Pf3MMwjHTwsGmQW74WADkeVmnZUIb3N51Cxk1F8f7DusSRsVOezHvH7qw62f3q0pCy48vA6nUvtnAcct0Enhxj_Rw7S5_GYShlyL24kGYbRI5g-auzvWQ72R_hd2X0GW9wrSnI1M9GxYw',
-    alt: 'Street editorial look in oversized ivory technical coat',
+    image: '/images/lookbook/look-01-paris-arcade.webp',
+    alt: 'Street editorial look under a stone arcade: the Soft Sand bonded trench coat worn open over ivory layers and wide trousers',
     featuredProductId: 'bonded-trench-coat',
   },
   {
@@ -369,9 +351,8 @@ export const SOCIAL_LOOKS: SocialLook[] = [
     handle: '@veron.atelier',
     caption: 'Saddle-stitched burnished terracotta knitwear & vegetable-tanned leather detailing.',
     location: 'Milan Textile Workshop',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCANVxt-ZS8RJYgtqep_AXpBIHALOfuzG0CajiQN7tVfMYSedqQLfS7Rf_hFGIxtPvD5bnXRG7PtjAfj7mvalOuZ9NiFuXuW9P3-Bru11T_s39JAbOTgqHO6Bgb5VH3UPb3S6roR3MwNti4vhgv2YqJEnsMkcaFcV2-chqbhHoapBXGYmQxJR1rDypVXhJtCHLijOSwlZC2GJbEW1agZk6Zt_ZHHOn3zB57JgOhk8Uda3E',
-    alt: 'Hand-stitched burnished terracotta leather bag detail',
+    image: '/images/lookbook/look-02-milan-workshop.webp',
+    alt: 'Burnished terracotta diagonal-rib knit beside a hand-stitched tan leather bag on a travertine workbench',
     featuredProductId: 'ribbed-merino-silk-knit',
   },
   {
@@ -379,9 +360,8 @@ export const SOCIAL_LOOKS: SocialLook[] = [
     handle: '@veron.atelier',
     caption: 'Inside the Hannam-dong flagship showroom: suspended brushed steel rail & limestone plinths.',
     location: 'Seoul, Yongsan-gu',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDgcJt6BSA7Ew_R2YVtFFKm3U54vgU6u3_ClkiIl1UR5dvjOVHQUabbkGsieuyBMLelLehi5f-fHXX6nTCCZ8p1Ahbt8GQdwv7ynDCdOXXZY3OeV4VL989vas_APJ20NXZCJ-bEZP4PQDo_ylJozAuz8QAN7vXI792zWuUEffiqmtDr6Gh7zbvgPz2aV0-SX93H2qnVFwUl8eHaBuE2wrLNPbBKHOFygN2woyHlKuLP4eA',
-    alt: 'VÉRON minimalist showroom with suspended steel rail',
+    image: '/images/lookbook/look-03-seoul-showroom.webp',
+    alt: 'VÉRON minimalist showroom: the charcoal cropped blazer hanging on a suspended brushed-steel rail beside limestone plinths',
     featuredProductId: 'cropped-studio-blazer',
   },
   {
@@ -389,9 +369,8 @@ export const SOCIAL_LOOKS: SocialLook[] = [
     handle: '@veron.atelier',
     caption: 'Edition 04 silhouette study: sculpted raw ivory poplin under afternoon studio skylight.',
     location: 'Paris Atelier',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCQPEIyiL1MbXPcCsp154lbswZeMoc85Nn6W5xvldaLmOB3AojVTZqrPVK_Run-jL6yI51y0kWNBCPPpgldilLqU5UV-pW6kgt2Rb-CcypYgT4hhhVanIgOcQ_E3WQ0p8c0FE6aVkYRhMbbBwzXvzfgt1yE-52dsTj52Bvk8DAMnUAGR-zJvrsQe_VRgxUbCACrArHgIneQ8RpmFNkKBl74Vh6g6AtsCyUzIVtIkTQgMis',
-    alt: 'Editorial portrait in sculpted ivory hood and slim eyewear',
+    image: '/images/lookbook/look-04-paris-atelier.webp',
+    alt: 'Full-length portrait of a dark-haired woman under a skylight in a white plaster studio, wearing warm ivory double-pleated wide-leg trousers and a sleeveless ivory top',
     featuredProductId: 'pleated-poplin-trousers',
   },
 ];

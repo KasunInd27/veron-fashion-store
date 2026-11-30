@@ -1,0 +1,125 @@
+{
+  "desktop": {
+    "pageHeight": {
+      "before": 7200,
+      "after": 7200,
+      "delta": 0
+    },
+    "horizontalOverflow": {
+      "before": 0,
+      "after": 0
+    },
+    "sectionHeightChanges": [],
+    "images": {
+      "before": {
+        "total": 8,
+        "loaded": 8
+      },
+      "after": {
+        "total": 20,
+        "loaded": 20
+      }
+    },
+    "fallbacks": {
+      "before": 12,
+      "after": 0,
+      "afterList": []
+    },
+    "remoteImagesAfter": 0,
+    "networkFailures": {
+      "before": 33,
+      "after": [
+        "404 http://127.0.0.1:3000/favicon.ico"
+      ]
+    },
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:3000/favicon.ico"
+    ],
+    "imageRatioMismatches": [
+      "/images/collections/collection-men.webp natural 2.062 box 0.75",
+      "/images/collections/collection-new-arrivals.webp natural 1.987 box 1.778"
+    ]
+  },
+  "tablet": {
+    "pageHeight": {
+      "before": 8955,
+      "after": 8955,
+      "delta": 0
+    },
+    "horizontalOverflow": {
+      "before": 0,
+      "after": 0
+    },
+    "sectionHeightChanges": [],
+    "images": {
+      "before": {
+        "total": 8,
+        "loaded": 8
+      },
+      "after": {
+        "total": 20,
+        "loaded": 20
+      }
+    },
+    "fallbacks": {
+      "before": 12,
+      "after": 0,
+      "afterList": []
+    },
+    "remoteImagesAfter": 0,
+    "networkFailures": {
+      "before": 32,
+      "after": []
+    },
+    "consoleErrors": [],
+    "imageRatioMismatches": [
+      "/images/hero/hero-01-architectural-form.webp natural 1.776 box 1.6",
+      "/images/hero/hero-02-street-culture.webp natural 1.777 box 1.6",
+      "/images/hero/hero-03-edition-04.webp natural 1.777 box 1.6",
+      "/images/collections/collection-men.webp natural 2.062 box 0.75",
+      "/images/collections/collection-new-arrivals.webp natural 1.987 box 1.778"
+    ]
+  },
+  "mobile": {
+    "pageHeight": {
+      "before": 10231,
+      "after": 10231,
+      "delta": 0
+    },
+    "horizontalOverflow": {
+      "before": 0,
+      "after": 0
+    },
+    "sectionHeightChanges": [],
+    "images": {
+      "before": {
+        "total": 8,
+        "loaded": 8
+      },
+      "after": {
+        "total": 20,
+        "loaded": 20
+      }
+    },
+    "fallbacks": {
+      "before": 12,
+      "after": 0,
+      "afterList": []
+    },
+    "remoteImagesAfter": 0,
+    "networkFailures": {
+      "before": 32,
+      "after": []
+    },
+    "consoleErrors": [],
+    "imageRatioMismatches": [
+      "/images/hero/hero-01-architectural-form.webp natural 1.776 box 0.8",
+      "/images/hero/hero-02-street-culture.webp natural 1.777 box 0.8",
+      "/images/hero/hero-03-edition-04.webp natural 1.777 box 0.8",
+      "/images/collections/collection-men.webp natural 2.062 box 0.75",
+      "/images/collections/collection-new-arrivals.webp natural 1.987 box 1.778"
+    ]
+  },
+  "servedFilesIdenticalToDisk": true,
+  "servedFileCount": 25
+}

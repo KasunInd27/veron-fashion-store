@@ -1,0 +1,1446 @@
+{
+  "capturedAt": "2026-11-30T11:07:49.996Z",
+  "baseUrl": "http://127.0.0.1:3000",
+  "viewports": {
+    "desktop": {
+      "alpha": {
+        "type": "image/webp",
+        "transparentPx": 646562,
+        "opaquePx": 261725,
+        "semiPx": 140289,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centreHoleAlpha": 22
+      },
+      "imagesOnPage": 24,
+      "knownIssues": [
+        {
+          "url": "http://127.0.0.1:3000/favicon.ico",
+          "status": 404
+        }
+      ]
+    },
+    "tablet": {
+      "alpha": {
+        "type": "image/webp",
+        "transparentPx": 646562,
+        "opaquePx": 261725,
+        "semiPx": 140289,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centreHoleAlpha": 22
+      },
+      "imagesOnPage": 24,
+      "knownIssues": []
+    },
+    "mobile": {
+      "alpha": {
+        "type": "image/webp",
+        "transparentPx": 646562,
+        "opaquePx": 261725,
+        "semiPx": 140289,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "centreHoleAlpha": 22
+      },
+      "imagesOnPage": 24,
+      "knownIssues": []
+    }
+  },
+  "checks": [
+    {
+      "viewport": "desktop",
+      "name": "Bonded Trench Coat: card primary",
+      "ok": true,
+      "src": "/images/products/bonded-trench-coat/primary.webp",
+      "alt": "Bonded Technical Trench Coat in Soft Sand",
+      "loaded": true,
+      "natural": "1086x1448",
+      "box": "316x421",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Bonded Trench Coat: card hover layer",
+      "ok": true,
+      "src": "/images/products/bonded-trench-coat/detail.webp",
+      "alt": "Bonded Technical Trench Coat in Soft Sand, back view with storm flap, centre vent and tied belt",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "316x421",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Bonded Trench Coat: modal Front",
+      "ok": true,
+      "src": "/images/products/bonded-trench-coat/primary.webp",
+      "alt": "Bonded Technical Trench Coat in Soft Sand",
+      "loaded": true,
+      "natural": "1086x1448",
+      "box": "447x596",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Bonded Trench Coat: modal Detail",
+      "ok": true,
+      "src": "/images/products/bonded-trench-coat/detail.webp",
+      "alt": "Bonded Technical Trench Coat in Soft Sand, back view with storm flap, centre vent and tied belt",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "447x596",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Cropped Studio Blazer: card primary",
+      "ok": true,
+      "src": "/images/products/cropped-studio-blazer/primary.webp",
+      "alt": "Cropped Architectural Blazer in Deep Charcoal",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "316x421",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Cropped Studio Blazer: card hover layer",
+      "ok": true,
+      "src": "/images/products/cropped-studio-blazer/detail.webp",
+      "alt": "Cropped Architectural Blazer open styling detail",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "316x421",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Cropped Studio Blazer: modal Front",
+      "ok": true,
+      "src": "/images/products/cropped-studio-blazer/primary.webp",
+      "alt": "Cropped Architectural Blazer in Deep Charcoal",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "447x596",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Cropped Studio Blazer: modal Detail",
+      "ok": true,
+      "src": "/images/products/cropped-studio-blazer/detail.webp",
+      "alt": "Cropped Architectural Blazer open styling detail",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "447x596",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Ribbed Merino-Silk Knit: card primary",
+      "ok": true,
+      "src": "/images/products/ribbed-merino-silk-knit/primary.webp",
+      "alt": "Sculpted Ribbed Merino-Silk Knit in Burnished Terracotta",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "316x421",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Ribbed Merino-Silk Knit: card hover layer",
+      "ok": true,
+      "src": "/images/products/ribbed-merino-silk-knit/detail.webp",
+      "alt": "Sculpted Ribbed Merino-Silk Knit diagonal rib texture close-up",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "316x421",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Ribbed Merino-Silk Knit: modal Front",
+      "ok": true,
+      "src": "/images/products/ribbed-merino-silk-knit/primary.webp",
+      "alt": "Sculpted Ribbed Merino-Silk Knit in Burnished Terracotta",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "447x596",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Ribbed Merino-Silk Knit: modal Detail",
+      "ok": true,
+      "src": "/images/products/ribbed-merino-silk-knit/detail.webp",
+      "alt": "Sculpted Ribbed Merino-Silk Knit diagonal rib texture close-up",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "447x596",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Pleated Poplin Trousers: card primary",
+      "ok": true,
+      "src": "/images/products/pleated-poplin-trousers/primary.webp",
+      "alt": "Wide-Leg Pleated Technical Poplin Trousers in Warm Ivory",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "316x421",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Pleated Poplin Trousers: card hover layer",
+      "ok": true,
+      "src": "/images/products/pleated-poplin-trousers/detail.webp",
+      "alt": "Wide-Leg Pleated Technical Poplin Trousers side drape detail",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "316x421",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Pleated Poplin Trousers: modal Front",
+      "ok": true,
+      "src": "/images/products/pleated-poplin-trousers/primary.webp",
+      "alt": "Wide-Leg Pleated Technical Poplin Trousers in Warm Ivory",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "447x596",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Pleated Poplin Trousers: modal Detail",
+      "ok": true,
+      "src": "/images/products/pleated-poplin-trousers/detail.webp",
+      "alt": "Wide-Leg Pleated Technical Poplin Trousers side drape detail",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "447x596",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Draped Silk Poplin Dress: card primary",
+      "ok": true,
+      "src": "/images/products/draped-silk-atelier-dress/primary.webp",
+      "alt": "Asymmetrical draped silk-poplin dress in warm ivory and terracotta",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "316x421",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Draped Silk Poplin Dress: card hover layer",
+      "ok": true,
+      "src": "/images/products/draped-silk-atelier-dress/detail.webp",
+      "alt": "Fluid drape silhouette in sunlit movement",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "316x421",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Draped Silk Poplin Dress: modal Front",
+      "ok": true,
+      "src": "/images/products/draped-silk-atelier-dress/primary.webp",
+      "alt": "Asymmetrical draped silk-poplin dress in warm ivory and terracotta",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "447x596",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Draped Silk Poplin Dress: modal Detail",
+      "ok": true,
+      "src": "/images/products/draped-silk-atelier-dress/detail.webp",
+      "alt": "Fluid drape silhouette in sunlit movement",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "447x596",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Modular Utility Blouson: card primary",
+      "ok": true,
+      "src": "/images/products/modular-utility-blouson/primary.webp",
+      "alt": "Modular Utility Blouson in Deep Charcoal: bonded-nylon blouson with ribbed stand collar, raglan sleeves and two large flap bellows pockets",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "316x421",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Modular Utility Blouson: card hover layer",
+      "ok": true,
+      "src": "/images/products/modular-utility-blouson/detail.webp",
+      "alt": "Modular Utility Blouson close-up: charcoal bonded-nylon flap bellows pocket and gusset, raglan seam and matte gunmetal zip pull",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "316x421",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Modular Utility Blouson: modal Front",
+      "ok": true,
+      "src": "/images/products/modular-utility-blouson/primary.webp",
+      "alt": "Modular Utility Blouson in Deep Charcoal: bonded-nylon blouson with ribbed stand collar, raglan sleeves and two large flap bellows pockets",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "447x596",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Modular Utility Blouson: modal Detail",
+      "ok": true,
+      "src": "/images/products/modular-utility-blouson/detail.webp",
+      "alt": "Modular Utility Blouson close-up: charcoal bonded-nylon flap bellows pocket and gusset, raglan seam and matte gunmetal zip pull",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "447x596",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Brand Story image (P11, native 1131x848)",
+      "ok": true,
+      "src": "/images/brand/brand-story-atelier.webp",
+      "alt": "VÉRON atelier designer draping heavy raw ivory silk on a sculptural dress form in sunlit studio",
+      "loaded": true,
+      "natural": "1131x848",
+      "box": "769x576",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Atelier sculpture (P12, native 1024x1024, object-contain)",
+      "ok": true,
+      "src": "/images/atelier/fabric-sculpture.webp",
+      "alt": "Floating iridescent warm ivory silk and brushed bronze 3D fabric sculpture in soft studio lighting",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "705x494",
+      "fit": "contain"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Atelier served file keeps transparency (corners alpha 0)",
+      "ok": true,
+      "type": "image/webp",
+      "transparentPx": 646562,
+      "opaquePx": 261725,
+      "semiPx": 140289,
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "centreHoleAlpha": 22
+    },
+    {
+      "viewport": "desktop",
+      "name": "Atelier has 3 finish buttons",
+      "ok": true,
+      "finishes": [
+        "Silk Pearl",
+        "Brushed Bronze",
+        "Mesh Study"
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "name": "Atelier finish 1 renders image (no fallback)",
+      "ok": true,
+      "src": "/images/atelier/fabric-sculpture.webp",
+      "alt": "Floating iridescent warm ivory silk and brushed bronze 3D fabric sculpture in soft studio lighting",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "705x494",
+      "fit": "contain"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Atelier finish 2 renders image (no fallback)",
+      "ok": true,
+      "src": "/images/atelier/fabric-sculpture.webp",
+      "alt": "Floating iridescent warm ivory silk and brushed bronze 3D fabric sculpture in soft studio lighting",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "705x494",
+      "fit": "contain"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Atelier finish 3 renders image (no fallback)",
+      "ok": true,
+      "src": "/images/atelier/fabric-sculpture.webp",
+      "alt": "Floating iridescent warm ivory silk and brushed bronze 3D fabric sculpture in soft studio lighting",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "705x494",
+      "fit": "contain"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Look 1: tile",
+      "ok": true,
+      "src": "/images/lookbook/look-01-paris-arcade.webp",
+      "alt": "Street editorial look under a stone arcade: the Soft Sand bonded trench coat worn open over ivory layers and wide trousers",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "318x318",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Look 1: modal",
+      "ok": true,
+      "src": "/images/lookbook/look-01-paris-arcade.webp",
+      "alt": "Street editorial look under a stone arcade: the Soft Sand bonded trench coat worn open over ivory layers and wide trousers",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "447x447",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Look 2: tile",
+      "ok": true,
+      "src": "/images/lookbook/look-02-milan-workshop.webp",
+      "alt": "Burnished terracotta diagonal-rib knit beside a hand-stitched tan leather bag on a travertine workbench",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "318x318",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Look 2: modal",
+      "ok": true,
+      "src": "/images/lookbook/look-02-milan-workshop.webp",
+      "alt": "Burnished terracotta diagonal-rib knit beside a hand-stitched tan leather bag on a travertine workbench",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "447x447",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Look 3: tile",
+      "ok": true,
+      "src": "/images/lookbook/look-03-seoul-showroom.webp",
+      "alt": "VÉRON minimalist showroom: the charcoal cropped blazer hanging on a suspended brushed-steel rail beside limestone plinths",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "318x318",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Look 3: modal",
+      "ok": true,
+      "src": "/images/lookbook/look-03-seoul-showroom.webp",
+      "alt": "VÉRON minimalist showroom: the charcoal cropped blazer hanging on a suspended brushed-steel rail beside limestone plinths",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "447x447",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Look 4: tile",
+      "ok": true,
+      "src": "/images/lookbook/look-04-paris-atelier.webp",
+      "alt": "Full-length portrait of a dark-haired woman under a skylight in a white plaster studio, wearing warm ivory double-pleated wide-leg trousers and a sleeveless ivory top",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "318x318",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Look 4: modal",
+      "ok": true,
+      "src": "/images/lookbook/look-04-paris-atelier.webp",
+      "alt": "Full-length portrait of a dark-haired woman under a skylight in a white plaster studio, wearing warm ivory double-pleated wide-leg trousers and a sleeveless ivory top",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "447x447",
+      "fit": "cover"
+    },
+    {
+      "viewport": "desktop",
+      "name": "Search modal thumbnails all load",
+      "ok": true,
+      "count": 6,
+      "bad": []
+    },
+    {
+      "viewport": "desktop",
+      "name": "No ResilientImage fallbacks on page",
+      "ok": true,
+      "fallbacks": []
+    },
+    {
+      "viewport": "desktop",
+      "name": "All page images loaded, none remote",
+      "ok": true,
+      "total": 24,
+      "bad": []
+    },
+    {
+      "viewport": "desktop",
+      "name": "No failed / blocked / remote network requests (excl. known favicon 404)",
+      "ok": true,
+      "failures": []
+    },
+    {
+      "viewport": "tablet",
+      "name": "Bonded Trench Coat: card primary",
+      "ok": true,
+      "src": "/images/products/bonded-trench-coat/primary.webp",
+      "alt": "Bonded Technical Trench Coat in Soft Sand",
+      "loaded": true,
+      "natural": "1086x1448",
+      "box": "346x461",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Bonded Trench Coat: card hover layer",
+      "ok": true,
+      "src": "/images/products/bonded-trench-coat/detail.webp",
+      "alt": "Bonded Technical Trench Coat in Soft Sand, back view with storm flap, centre vent and tied belt",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "346x461",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Bonded Trench Coat: modal Front",
+      "ok": true,
+      "src": "/images/products/bonded-trench-coat/primary.webp",
+      "alt": "Bonded Technical Trench Coat in Soft Sand",
+      "loaded": true,
+      "natural": "1086x1448",
+      "box": "359x479",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Bonded Trench Coat: modal Detail",
+      "ok": true,
+      "src": "/images/products/bonded-trench-coat/detail.webp",
+      "alt": "Bonded Technical Trench Coat in Soft Sand, back view with storm flap, centre vent and tied belt",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "359x479",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Cropped Studio Blazer: card primary",
+      "ok": true,
+      "src": "/images/products/cropped-studio-blazer/primary.webp",
+      "alt": "Cropped Architectural Blazer in Deep Charcoal",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "346x461",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Cropped Studio Blazer: card hover layer",
+      "ok": true,
+      "src": "/images/products/cropped-studio-blazer/detail.webp",
+      "alt": "Cropped Architectural Blazer open styling detail",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "346x461",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Cropped Studio Blazer: modal Front",
+      "ok": true,
+      "src": "/images/products/cropped-studio-blazer/primary.webp",
+      "alt": "Cropped Architectural Blazer in Deep Charcoal",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "359x479",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Cropped Studio Blazer: modal Detail",
+      "ok": true,
+      "src": "/images/products/cropped-studio-blazer/detail.webp",
+      "alt": "Cropped Architectural Blazer open styling detail",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "359x479",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Ribbed Merino-Silk Knit: card primary",
+      "ok": true,
+      "src": "/images/products/ribbed-merino-silk-knit/primary.webp",
+      "alt": "Sculpted Ribbed Merino-Silk Knit in Burnished Terracotta",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "346x461",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Ribbed Merino-Silk Knit: card hover layer",
+      "ok": true,
+      "src": "/images/products/ribbed-merino-silk-knit/detail.webp",
+      "alt": "Sculpted Ribbed Merino-Silk Knit diagonal rib texture close-up",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "346x461",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Ribbed Merino-Silk Knit: modal Front",
+      "ok": true,
+      "src": "/images/products/ribbed-merino-silk-knit/primary.webp",
+      "alt": "Sculpted Ribbed Merino-Silk Knit in Burnished Terracotta",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "359x479",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Ribbed Merino-Silk Knit: modal Detail",
+      "ok": true,
+      "src": "/images/products/ribbed-merino-silk-knit/detail.webp",
+      "alt": "Sculpted Ribbed Merino-Silk Knit diagonal rib texture close-up",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "359x479",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Pleated Poplin Trousers: card primary",
+      "ok": true,
+      "src": "/images/products/pleated-poplin-trousers/primary.webp",
+      "alt": "Wide-Leg Pleated Technical Poplin Trousers in Warm Ivory",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "346x461",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Pleated Poplin Trousers: card hover layer",
+      "ok": true,
+      "src": "/images/products/pleated-poplin-trousers/detail.webp",
+      "alt": "Wide-Leg Pleated Technical Poplin Trousers side drape detail",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "346x461",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Pleated Poplin Trousers: modal Front",
+      "ok": true,
+      "src": "/images/products/pleated-poplin-trousers/primary.webp",
+      "alt": "Wide-Leg Pleated Technical Poplin Trousers in Warm Ivory",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "359x479",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Pleated Poplin Trousers: modal Detail",
+      "ok": true,
+      "src": "/images/products/pleated-poplin-trousers/detail.webp",
+      "alt": "Wide-Leg Pleated Technical Poplin Trousers side drape detail",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "359x479",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Draped Silk Poplin Dress: card primary",
+      "ok": true,
+      "src": "/images/products/draped-silk-atelier-dress/primary.webp",
+      "alt": "Asymmetrical draped silk-poplin dress in warm ivory and terracotta",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "346x461",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Draped Silk Poplin Dress: card hover layer",
+      "ok": true,
+      "src": "/images/products/draped-silk-atelier-dress/detail.webp",
+      "alt": "Fluid drape silhouette in sunlit movement",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "346x461",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Draped Silk Poplin Dress: modal Front",
+      "ok": true,
+      "src": "/images/products/draped-silk-atelier-dress/primary.webp",
+      "alt": "Asymmetrical draped silk-poplin dress in warm ivory and terracotta",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "359x479",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Draped Silk Poplin Dress: modal Detail",
+      "ok": true,
+      "src": "/images/products/draped-silk-atelier-dress/detail.webp",
+      "alt": "Fluid drape silhouette in sunlit movement",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "359x479",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Modular Utility Blouson: card primary",
+      "ok": true,
+      "src": "/images/products/modular-utility-blouson/primary.webp",
+      "alt": "Modular Utility Blouson in Deep Charcoal: bonded-nylon blouson with ribbed stand collar, raglan sleeves and two large flap bellows pockets",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "346x461",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Modular Utility Blouson: card hover layer",
+      "ok": true,
+      "src": "/images/products/modular-utility-blouson/detail.webp",
+      "alt": "Modular Utility Blouson close-up: charcoal bonded-nylon flap bellows pocket and gusset, raglan seam and matte gunmetal zip pull",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "346x461",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Modular Utility Blouson: modal Front",
+      "ok": true,
+      "src": "/images/products/modular-utility-blouson/primary.webp",
+      "alt": "Modular Utility Blouson in Deep Charcoal: bonded-nylon blouson with ribbed stand collar, raglan sleeves and two large flap bellows pockets",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "359x479",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Modular Utility Blouson: modal Detail",
+      "ok": true,
+      "src": "/images/products/modular-utility-blouson/detail.webp",
+      "alt": "Modular Utility Blouson close-up: charcoal bonded-nylon flap bellows pocket and gusset, raglan seam and matte gunmetal zip pull",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "359x479",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Brand Story image (P11, native 1131x848)",
+      "ok": true,
+      "src": "/images/brand/brand-story-atelier.webp",
+      "alt": "VÉRON atelier designer draping heavy raw ivory silk on a sculptural dress form in sunlit studio",
+      "loaded": true,
+      "natural": "1131x848",
+      "box": "718x538",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Atelier sculpture (P12, native 1024x1024, object-contain)",
+      "ok": true,
+      "src": "/images/atelier/fabric-sculpture.webp",
+      "alt": "Floating iridescent warm ivory silk and brushed bronze 3D fabric sculpture in soft studio lighting",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "670x510",
+      "fit": "contain"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Atelier served file keeps transparency (corners alpha 0)",
+      "ok": true,
+      "type": "image/webp",
+      "transparentPx": 646562,
+      "opaquePx": 261725,
+      "semiPx": 140289,
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "centreHoleAlpha": 22
+    },
+    {
+      "viewport": "tablet",
+      "name": "Atelier has 3 finish buttons",
+      "ok": true,
+      "finishes": [
+        "Silk Pearl",
+        "Brushed Bronze",
+        "Mesh Study"
+      ]
+    },
+    {
+      "viewport": "tablet",
+      "name": "Atelier finish 1 renders image (no fallback)",
+      "ok": true,
+      "src": "/images/atelier/fabric-sculpture.webp",
+      "alt": "Floating iridescent warm ivory silk and brushed bronze 3D fabric sculpture in soft studio lighting",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "670x510",
+      "fit": "contain"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Atelier finish 2 renders image (no fallback)",
+      "ok": true,
+      "src": "/images/atelier/fabric-sculpture.webp",
+      "alt": "Floating iridescent warm ivory silk and brushed bronze 3D fabric sculpture in soft studio lighting",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "670x510",
+      "fit": "contain"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Atelier finish 3 renders image (no fallback)",
+      "ok": true,
+      "src": "/images/atelier/fabric-sculpture.webp",
+      "alt": "Floating iridescent warm ivory silk and brushed bronze 3D fabric sculpture in soft studio lighting",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "670x510",
+      "fit": "contain"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Look 1: tile",
+      "ok": true,
+      "src": "/images/lookbook/look-01-paris-arcade.webp",
+      "alt": "Street editorial look under a stone arcade: the Soft Sand bonded trench coat worn open over ivory layers and wide trousers",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "352x352",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Look 1: modal",
+      "ok": true,
+      "src": "/images/lookbook/look-01-paris-arcade.webp",
+      "alt": "Street editorial look under a stone arcade: the Soft Sand bonded trench coat worn open over ivory layers and wide trousers",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "428x428",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Look 2: tile",
+      "ok": true,
+      "src": "/images/lookbook/look-02-milan-workshop.webp",
+      "alt": "Burnished terracotta diagonal-rib knit beside a hand-stitched tan leather bag on a travertine workbench",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "352x352",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Look 2: modal",
+      "ok": true,
+      "src": "/images/lookbook/look-02-milan-workshop.webp",
+      "alt": "Burnished terracotta diagonal-rib knit beside a hand-stitched tan leather bag on a travertine workbench",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "428x428",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Look 3: tile",
+      "ok": true,
+      "src": "/images/lookbook/look-03-seoul-showroom.webp",
+      "alt": "VÉRON minimalist showroom: the charcoal cropped blazer hanging on a suspended brushed-steel rail beside limestone plinths",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "352x352",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Look 3: modal",
+      "ok": true,
+      "src": "/images/lookbook/look-03-seoul-showroom.webp",
+      "alt": "VÉRON minimalist showroom: the charcoal cropped blazer hanging on a suspended brushed-steel rail beside limestone plinths",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "428x428",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Look 4: tile",
+      "ok": true,
+      "src": "/images/lookbook/look-04-paris-atelier.webp",
+      "alt": "Full-length portrait of a dark-haired woman under a skylight in a white plaster studio, wearing warm ivory double-pleated wide-leg trousers and a sleeveless ivory top",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "352x352",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Look 4: modal",
+      "ok": true,
+      "src": "/images/lookbook/look-04-paris-atelier.webp",
+      "alt": "Full-length portrait of a dark-haired woman under a skylight in a white plaster studio, wearing warm ivory double-pleated wide-leg trousers and a sleeveless ivory top",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "428x428",
+      "fit": "cover"
+    },
+    {
+      "viewport": "tablet",
+      "name": "Search modal thumbnails all load",
+      "ok": true,
+      "count": 6,
+      "bad": []
+    },
+    {
+      "viewport": "tablet",
+      "name": "No ResilientImage fallbacks on page",
+      "ok": true,
+      "fallbacks": []
+    },
+    {
+      "viewport": "tablet",
+      "name": "All page images loaded, none remote",
+      "ok": true,
+      "total": 24,
+      "bad": []
+    },
+    {
+      "viewport": "tablet",
+      "name": "No failed / blocked / remote network requests (excl. known favicon 404)",
+      "ok": true,
+      "failures": []
+    },
+    {
+      "viewport": "mobile",
+      "name": "Bonded Trench Coat: card primary",
+      "ok": true,
+      "src": "/images/products/bonded-trench-coat/primary.webp",
+      "alt": "Bonded Technical Trench Coat in Soft Sand",
+      "loaded": true,
+      "natural": "1086x1448",
+      "box": "325x433",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Bonded Trench Coat: card hover layer",
+      "ok": true,
+      "src": "/images/products/bonded-trench-coat/detail.webp",
+      "alt": "Bonded Technical Trench Coat in Soft Sand, back view with storm flap, centre vent and tied belt",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "325x433",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Bonded Trench Coat: modal Front",
+      "ok": true,
+      "src": "/images/products/bonded-trench-coat/primary.webp",
+      "alt": "Bonded Technical Trench Coat in Soft Sand",
+      "loaded": true,
+      "natural": "1086x1448",
+      "box": "341x455",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Bonded Trench Coat: modal Detail",
+      "ok": true,
+      "src": "/images/products/bonded-trench-coat/detail.webp",
+      "alt": "Bonded Technical Trench Coat in Soft Sand, back view with storm flap, centre vent and tied belt",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "341x455",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Cropped Studio Blazer: card primary",
+      "ok": true,
+      "src": "/images/products/cropped-studio-blazer/primary.webp",
+      "alt": "Cropped Architectural Blazer in Deep Charcoal",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "325x433",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Cropped Studio Blazer: card hover layer",
+      "ok": true,
+      "src": "/images/products/cropped-studio-blazer/detail.webp",
+      "alt": "Cropped Architectural Blazer open styling detail",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "325x433",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Cropped Studio Blazer: modal Front",
+      "ok": true,
+      "src": "/images/products/cropped-studio-blazer/primary.webp",
+      "alt": "Cropped Architectural Blazer in Deep Charcoal",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "341x455",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Cropped Studio Blazer: modal Detail",
+      "ok": true,
+      "src": "/images/products/cropped-studio-blazer/detail.webp",
+      "alt": "Cropped Architectural Blazer open styling detail",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "341x455",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Ribbed Merino-Silk Knit: card primary",
+      "ok": true,
+      "src": "/images/products/ribbed-merino-silk-knit/primary.webp",
+      "alt": "Sculpted Ribbed Merino-Silk Knit in Burnished Terracotta",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "325x433",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Ribbed Merino-Silk Knit: card hover layer",
+      "ok": true,
+      "src": "/images/products/ribbed-merino-silk-knit/detail.webp",
+      "alt": "Sculpted Ribbed Merino-Silk Knit diagonal rib texture close-up",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "325x433",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Ribbed Merino-Silk Knit: modal Front",
+      "ok": true,
+      "src": "/images/products/ribbed-merino-silk-knit/primary.webp",
+      "alt": "Sculpted Ribbed Merino-Silk Knit in Burnished Terracotta",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "341x455",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Ribbed Merino-Silk Knit: modal Detail",
+      "ok": true,
+      "src": "/images/products/ribbed-merino-silk-knit/detail.webp",
+      "alt": "Sculpted Ribbed Merino-Silk Knit diagonal rib texture close-up",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "341x455",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Pleated Poplin Trousers: card primary",
+      "ok": true,
+      "src": "/images/products/pleated-poplin-trousers/primary.webp",
+      "alt": "Wide-Leg Pleated Technical Poplin Trousers in Warm Ivory",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "325x433",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Pleated Poplin Trousers: card hover layer",
+      "ok": true,
+      "src": "/images/products/pleated-poplin-trousers/detail.webp",
+      "alt": "Wide-Leg Pleated Technical Poplin Trousers side drape detail",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "325x433",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Pleated Poplin Trousers: modal Front",
+      "ok": true,
+      "src": "/images/products/pleated-poplin-trousers/primary.webp",
+      "alt": "Wide-Leg Pleated Technical Poplin Trousers in Warm Ivory",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "341x455",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Pleated Poplin Trousers: modal Detail",
+      "ok": true,
+      "src": "/images/products/pleated-poplin-trousers/detail.webp",
+      "alt": "Wide-Leg Pleated Technical Poplin Trousers side drape detail",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "341x455",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Draped Silk Poplin Dress: card primary",
+      "ok": true,
+      "src": "/images/products/draped-silk-atelier-dress/primary.webp",
+      "alt": "Asymmetrical draped silk-poplin dress in warm ivory and terracotta",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "325x433",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Draped Silk Poplin Dress: card hover layer",
+      "ok": true,
+      "src": "/images/products/draped-silk-atelier-dress/detail.webp",
+      "alt": "Fluid drape silhouette in sunlit movement",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "325x433",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Draped Silk Poplin Dress: modal Front",
+      "ok": true,
+      "src": "/images/products/draped-silk-atelier-dress/primary.webp",
+      "alt": "Asymmetrical draped silk-poplin dress in warm ivory and terracotta",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "341x455",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Draped Silk Poplin Dress: modal Detail",
+      "ok": true,
+      "src": "/images/products/draped-silk-atelier-dress/detail.webp",
+      "alt": "Fluid drape silhouette in sunlit movement",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "341x455",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Modular Utility Blouson: card primary",
+      "ok": true,
+      "src": "/images/products/modular-utility-blouson/primary.webp",
+      "alt": "Modular Utility Blouson in Deep Charcoal: bonded-nylon blouson with ribbed stand collar, raglan sleeves and two large flap bellows pockets",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "325x433",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Modular Utility Blouson: card hover layer",
+      "ok": true,
+      "src": "/images/products/modular-utility-blouson/detail.webp",
+      "alt": "Modular Utility Blouson close-up: charcoal bonded-nylon flap bellows pocket and gusset, raglan seam and matte gunmetal zip pull",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "325x433",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Modular Utility Blouson: modal Front",
+      "ok": true,
+      "src": "/images/products/modular-utility-blouson/primary.webp",
+      "alt": "Modular Utility Blouson in Deep Charcoal: bonded-nylon blouson with ribbed stand collar, raglan sleeves and two large flap bellows pockets",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "341x455",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Modular Utility Blouson: modal Detail",
+      "ok": true,
+      "src": "/images/products/modular-utility-blouson/detail.webp",
+      "alt": "Modular Utility Blouson close-up: charcoal bonded-nylon flap bellows pocket and gusset, raglan seam and matte gunmetal zip pull",
+      "loaded": true,
+      "natural": "896x1200",
+      "box": "341x455",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Brand Story image (P11, native 1131x848)",
+      "ok": true,
+      "src": "/images/brand/brand-story-atelier.webp",
+      "alt": "VÉRON atelier designer draping heavy raw ivory silk on a sculptural dress form in sunlit studio",
+      "loaded": true,
+      "natural": "1131x848",
+      "box": "325x243",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Atelier sculpture (P12, native 1024x1024, object-contain)",
+      "ok": true,
+      "src": "/images/atelier/fabric-sculpture.webp",
+      "alt": "Floating iridescent warm ivory silk and brushed bronze 3D fabric sculpture in soft studio lighting",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "277x277",
+      "fit": "contain"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Atelier served file keeps transparency (corners alpha 0)",
+      "ok": true,
+      "type": "image/webp",
+      "transparentPx": 646562,
+      "opaquePx": 261725,
+      "semiPx": 140289,
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "centreHoleAlpha": 22
+    },
+    {
+      "viewport": "mobile",
+      "name": "Atelier has 3 finish buttons",
+      "ok": true,
+      "finishes": [
+        "Silk Pearl",
+        "Brushed Bronze",
+        "Mesh Study"
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "name": "Atelier finish 1 renders image (no fallback)",
+      "ok": true,
+      "src": "/images/atelier/fabric-sculpture.webp",
+      "alt": "Floating iridescent warm ivory silk and brushed bronze 3D fabric sculpture in soft studio lighting",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "277x277",
+      "fit": "contain"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Atelier finish 2 renders image (no fallback)",
+      "ok": true,
+      "src": "/images/atelier/fabric-sculpture.webp",
+      "alt": "Floating iridescent warm ivory silk and brushed bronze 3D fabric sculpture in soft studio lighting",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "277x277",
+      "fit": "contain"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Atelier finish 3 renders image (no fallback)",
+      "ok": true,
+      "src": "/images/atelier/fabric-sculpture.webp",
+      "alt": "Floating iridescent warm ivory silk and brushed bronze 3D fabric sculpture in soft studio lighting",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "277x277",
+      "fit": "contain"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Look 1: tile",
+      "ok": true,
+      "src": "/images/lookbook/look-01-paris-arcade.webp",
+      "alt": "Street editorial look under a stone arcade: the Soft Sand bonded trench coat worn open over ivory layers and wide trousers",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "156x156",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Look 1: modal",
+      "ok": true,
+      "src": "/images/lookbook/look-01-paris-arcade.webp",
+      "alt": "Street editorial look under a stone arcade: the Soft Sand bonded trench coat worn open over ivory layers and wide trousers",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "341x341",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Look 2: tile",
+      "ok": true,
+      "src": "/images/lookbook/look-02-milan-workshop.webp",
+      "alt": "Burnished terracotta diagonal-rib knit beside a hand-stitched tan leather bag on a travertine workbench",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "156x156",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Look 2: modal",
+      "ok": true,
+      "src": "/images/lookbook/look-02-milan-workshop.webp",
+      "alt": "Burnished terracotta diagonal-rib knit beside a hand-stitched tan leather bag on a travertine workbench",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "341x341",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Look 3: tile",
+      "ok": true,
+      "src": "/images/lookbook/look-03-seoul-showroom.webp",
+      "alt": "VÉRON minimalist showroom: the charcoal cropped blazer hanging on a suspended brushed-steel rail beside limestone plinths",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "156x156",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Look 3: modal",
+      "ok": true,
+      "src": "/images/lookbook/look-03-seoul-showroom.webp",
+      "alt": "VÉRON minimalist showroom: the charcoal cropped blazer hanging on a suspended brushed-steel rail beside limestone plinths",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "341x341",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Look 4: tile",
+      "ok": true,
+      "src": "/images/lookbook/look-04-paris-atelier.webp",
+      "alt": "Full-length portrait of a dark-haired woman under a skylight in a white plaster studio, wearing warm ivory double-pleated wide-leg trousers and a sleeveless ivory top",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "156x156",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Look 4: modal",
+      "ok": true,
+      "src": "/images/lookbook/look-04-paris-atelier.webp",
+      "alt": "Full-length portrait of a dark-haired woman under a skylight in a white plaster studio, wearing warm ivory double-pleated wide-leg trousers and a sleeveless ivory top",
+      "loaded": true,
+      "natural": "1024x1024",
+      "box": "341x341",
+      "fit": "cover"
+    },
+    {
+      "viewport": "mobile",
+      "name": "Search modal thumbnails all load",
+      "ok": true,
+      "count": 6,
+      "bad": []
+    },
+    {
+      "viewport": "mobile",
+      "name": "No ResilientImage fallbacks on page",
+      "ok": true,
+      "fallbacks": []
+    },
+    {
+      "viewport": "mobile",
+      "name": "All page images loaded, none remote",
+      "ok": true,
+      "total": 24,
+      "bad": []
+    },
+    {
+      "viewport": "mobile",
+      "name": "No failed / blocked / remote network requests (excl. known favicon 404)",
+      "ok": true,
+      "failures": []
+    }
+  ],
+  "summary": {
+    "total": 129,
+    "passed": 129,
+    "failed": []
+  }
+}

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 interface ResilientImageProps {
   src: string;
@@ -14,6 +14,16 @@ export function ResilientImage({
   fallbackLabel,
 }: ResilientImageProps) {
   const [hasError, setHasError] = useState(false);
+  const imgRef = useRef<HTMLImageElement>(null);
+
+  // With server rendering, the <img> can fail before React hydrates and attaches
+  // onError, so the error event is missed. Detect that case once on mount.
+  useEffect(() => {
+    const img = imgRef.current;
+    if (img && img.complete && img.naturalWidth === 0) {
+      setHasError(true);
+    }
+  }, []);
 
   if (hasError) {
     return (
@@ -42,6 +52,7 @@ export function ResilientImage({
 
   return (
     <img
+      ref={imgRef}
       src={src}
       alt={alt}
       referrerPolicy="no-referrer"

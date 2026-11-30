@@ -1,3 +1,5 @@
+'use client';
+
 import { useEffect, useState } from 'react';
 import { Atelier3DSection } from './components/Atelier3DSection';
 import { BrandStorySection } from './components/BrandStorySection';

@@ -1,0 +1,318 @@
+{
+  "capturedAt": "2026-11-30T18:43:53.009Z",
+  "baseUrl": "http://127.0.0.1:3000",
+  "label": "prod",
+  "summary": {
+    "total": 33,
+    "passed": 33,
+    "failed": []
+  },
+  "results": [
+    {
+      "name": "hero: auto-advance steps by exactly one slide",
+      "ok": true,
+      "detail": [
+        {
+          "t": 0,
+          "idx": 0
+        },
+        {
+          "t": 4155,
+          "idx": 1
+        },
+        {
+          "t": 9638,
+          "idx": 2
+        }
+      ]
+    },
+    {
+      "name": "hero: interval ≈ 5.5 s (±300 ms)",
+      "ok": true,
+      "detail": [
+        5483
+      ]
+    },
+    {
+      "name": "hero: hover pauses autoplay",
+      "ok": true,
+      "detail": {
+        "before": 2,
+        "after": 2
+      }
+    },
+    {
+      "name": "hero: pause button stops autoplay and relabels",
+      "ok": true,
+      "detail": {
+        "before": 2,
+        "after": 2
+      }
+    },
+    {
+      "name": "hero: tab 03, next wraps to 01, previous wraps to 03",
+      "ok": true,
+      "detail": {
+        "tab": {
+          "idx": 2,
+          "h1": "Fluid Silhouettes, Sunlit Luxury."
+        },
+        "next": 0,
+        "prev": 2
+      }
+    },
+    {
+      "name": "catalogue: curated 4 → all 6 → curated 4",
+      "ok": true,
+      "detail": [
+        "4 Pieces",
+        "6 Pieces",
+        "4 Pieces"
+      ]
+    },
+    {
+      "name": "catalogue: Men tab selected",
+      "ok": true,
+      "detail": [
+        "Men"
+      ]
+    },
+    {
+      "name": "nav: Women link filters + scrolls to #featured",
+      "ok": true,
+      "detail": {
+        "sel": [
+          "Women"
+        ],
+        "featuredTop": 0
+      }
+    },
+    {
+      "name": "collections: Women card sets Women filter",
+      "ok": true,
+      "detail": [
+        "Women"
+      ]
+    },
+    {
+      "name": "trending: capsule card applies capsule chip",
+      "ok": true,
+      "detail": "Capsule: monolithclose"
+    },
+    {
+      "name": "card: swatch selection updates aria-pressed + colour text",
+      "ok": true,
+      "detail": {
+        "pressed": "true",
+        "name": "Deep Charcoal",
+        "meta": "Technical Wool · Charcoal"
+      }
+    },
+    {
+      "name": "card: wishlist toggle increments header count",
+      "ok": true,
+      "detail": [
+        "Wishlist (1 saved)",
+        "Wishlist (2 saved)"
+      ]
+    },
+    {
+      "name": "card: Quick Add increments bag + shows toast",
+      "ok": true,
+      "detail": {
+        "b0": "Shopping bag with 2 items",
+        "bag": "Shopping bag with 3 items",
+        "toast": "check_circleBonded Trench Coat (Deep Charcoal) added to bagView Bag"
+      }
+    },
+    {
+      "name": "toast: View Bag opens the bag drawer",
+      "ok": true
+    },
+    {
+      "name": "bag: + / − / Remove update the count",
+      "ok": true,
+      "detail": [
+        "Your Selection (3)",
+        "Your Selection (4)",
+        "Your Selection (2)"
+      ]
+    },
+    {
+      "name": "checkout: form → confirmation, bag emptied",
+      "ok": true,
+      "detail": {
+        "step": "Delivery Details",
+        "h2": "Dispatch Scheduled",
+        "order": "VRN-8241",
+        "bag": "Shopping bag with 0 items"
+      }
+    },
+    {
+      "name": "account: new order listed above seeded VRN-3819",
+      "ok": true,
+      "detail": "VRN-8241"
+    },
+    {
+      "name": "wishlist: Move to Bag moves one item",
+      "ok": true,
+      "detail": {
+        "n0": 2,
+        "left": 1,
+        "bag": "Shopping bag with 1 items"
+      }
+    },
+    {
+      "name": "product modal: Front/Detail swap images",
+      "ok": true,
+      "detail": {
+        "name": "Bonded Trench Coat",
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "detailSrc": "/images/products/bonded-trench-coat/detail.webp",
+        "frontSrc": "/images/products/bonded-trench-coat/primary.webp"
+      }
+    },
+    {
+      "name": "product modal: Add to Bag increments bag and closes modal",
+      "ok": true,
+      "detail": {
+        "b0": "Shopping bag with 1 items",
+        "bag": "Shopping bag with 2 items",
+        "modalOpen": false
+      }
+    },
+    {
+      "name": "product modal: close button closes",
+      "ok": true
+    },
+    {
+      "name": "search: autofocus, \"\" → 6, \"trench\" → 1, \"zzz\" → empty state",
+      "ok": true,
+      "detail": {
+        "all": {
+          "results": 6,
+          "empty": false,
+          "focused": true
+        },
+        "trench": {
+          "results": 1,
+          "empty": false,
+          "focused": true
+        },
+        "silk": {
+          "results": 2,
+          "empty": false,
+          "focused": true
+        },
+        "none": {
+          "results": 0,
+          "empty": true,
+          "focused": true
+        }
+      }
+    },
+    {
+      "name": "search: selecting a result opens its product modal",
+      "ok": true
+    },
+    {
+      "name": "lookbook: tile opens look; Shop This Piece opens product modal",
+      "ok": true,
+      "detail": {
+        "look": false,
+        "product": "Bonded Trench Coat"
+      }
+    },
+    {
+      "name": "footer: support link opens and closes support notice",
+      "ok": true
+    },
+    {
+      "name": "currency: $680 → €626 → ₩938,400 → $680 (first card)",
+      "ok": true,
+      "detail": [
+        "$680",
+        "€626",
+        "₩938,400",
+        "$680"
+      ]
+    },
+    {
+      "name": "atelier: each finish toggles aria-pressed; mesh only on Mesh Study",
+      "ok": true,
+      "detail": [
+        {
+          "name": "Silk Pearl",
+          "pressed": "true,false,false",
+          "mesh": false
+        },
+        {
+          "name": "Brushed Bronze",
+          "pressed": "false,true,false",
+          "mesh": false
+        },
+        {
+          "name": "Mesh Study",
+          "pressed": "false,false,true",
+          "mesh": true
+        }
+      ]
+    },
+    {
+      "name": "atelier: pointer move tilts the sculpture",
+      "ok": true,
+      "detail": "rotateY(3deg) rotateX(2.58929deg) scale(1.02)"
+    },
+    {
+      "name": "newsletter: submit shows confirmation + clears input",
+      "ok": true,
+      "detail": "Thank you. You are registered for private VÉRON dispatches."
+    },
+    {
+      "name": "escape: closes open overlay",
+      "ok": true
+    },
+    {
+      "name": "mobile menu (768): opens; Men link closes it and applies the filter",
+      "ok": true,
+      "detail": {
+        "e0": "false",
+        "open": {
+          "exp": "true",
+          "menu": true
+        },
+        "after": {
+          "menu": false,
+          "sel": [
+            "Men"
+          ],
+          "top": -278
+        }
+      }
+    },
+    {
+      "name": "mobile menu (375): toggles without horizontal overflow",
+      "ok": true,
+      "detail": {
+        "menu": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "console: no errors, exceptions or hydration warnings (favicon 404 excluded)",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "console": {
+    "desktop": [],
+    "tablet": [],
+    "mobile": []
+  }
+}

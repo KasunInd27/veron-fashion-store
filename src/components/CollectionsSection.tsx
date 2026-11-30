@@ -1,3 +1,5 @@
+'use client';
+
 import { COLLECTION_IMAGES, ProductCategory } from '../data/veronData';
 import { ResilientImage } from './ResilientImage';
 

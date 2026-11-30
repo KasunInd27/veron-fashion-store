@@ -20,10 +20,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* Same font <link>s, in the same order, as the former index.html */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
+        {/* The root layout applies to every route, so these fonts are site-wide (the
+            no-page-custom-font rule targets pages/_document and misfires here). */}
+        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
         <link
           href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,400..700;1,5..1200,400..700&family=Poppins:wght@300;400;500;600&family=Red+Hat+Mono:wght@400;500&display=swap"
           rel="stylesheet"
         />
+        {/* display=block is intentional for the icon font: it hides raw ligature words
+            (e.g. "shopping_bag") until Material Symbols has loaded. */}
+        {/* eslint-disable-next-line @next/next/no-page-custom-font, @next/next/google-font-display */}
         <link
           href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
           rel="stylesheet"

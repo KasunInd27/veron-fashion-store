@@ -1,3 +1,5 @@
+'use client';
+
 import { useEffect, useRef, useState } from 'react';
 import { HERO_SLIDES } from '../data/veronData';
 import { ResilientImage } from './ResilientImage';

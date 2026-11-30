@@ -1,0 +1,176 @@
+{
+  "generatedAt": "2026-11-30T18:43:53.225Z",
+  "exactFields": [
+    "url",
+    "title",
+    "viewport",
+    "dpr",
+    "media",
+    "pageHeight",
+    "horizontalOverflow",
+    "overflowingElements",
+    "navVisible",
+    "serviceWorker",
+    "fonts",
+    "sections",
+    "grids",
+    "images",
+    "fallbacks",
+    "typography",
+    "colors"
+  ],
+  "viewports": {
+    "desktop": {
+      "pageHeight": {
+        "m0": 7200,
+        "next": 7200
+      },
+      "images": "20/20",
+      "fallbacks": 0,
+      "exact": {
+        "url": "identical",
+        "title": "identical",
+        "viewport": "identical",
+        "dpr": "identical",
+        "media": "identical",
+        "pageHeight": "identical",
+        "horizontalOverflow": "identical",
+        "overflowingElements": "identical",
+        "navVisible": "identical",
+        "serviceWorker": "identical",
+        "fonts": "identical",
+        "sections": "identical",
+        "grids": "identical",
+        "images": "identical",
+        "fallbacks": "identical",
+        "typography": "identical",
+        "colors": "identical"
+      },
+      "info": {
+        "scripts": {
+          "m0": [],
+          "next": []
+        },
+        "consoleM0": [
+          {
+            "level": "log:error",
+            "text": "Failed to load resource: the server responded with a status of 404 (Not Found) http://127.0.0.1:3000/favicon.ico"
+          }
+        ],
+        "consoleNext": [],
+        "networkFailuresM0": [
+          "404 http://127.0.0.1:3000/favicon.ico"
+        ],
+        "networkFailuresNext": [],
+        "imageRequestsM0": 42,
+        "imageRequestsNext": 43,
+        "remoteImageRequestsNext": []
+      }
+    },
+    "tablet": {
+      "pageHeight": {
+        "m0": 8955,
+        "next": 8955
+      },
+      "images": "20/20",
+      "fallbacks": 0,
+      "exact": {
+        "url": "identical",
+        "title": "identical",
+        "viewport": "identical",
+        "dpr": "identical",
+        "media": "identical",
+        "pageHeight": "identical",
+        "horizontalOverflow": "identical",
+        "overflowingElements": "identical",
+        "navVisible": "identical",
+        "serviceWorker": "identical",
+        "fonts": "identical",
+        "sections": "identical",
+        "grids": "identical",
+        "images": "identical",
+        "fallbacks": "identical",
+        "typography": "identical",
+        "colors": "identical"
+      },
+      "info": {
+        "scripts": {
+          "m0": [],
+          "next": []
+        },
+        "consoleM0": [],
+        "consoleNext": [],
+        "networkFailuresM0": [],
+        "networkFailuresNext": [],
+        "imageRequestsM0": 42,
+        "imageRequestsNext": 42,
+        "remoteImageRequestsNext": []
+      }
+    },
+    "mobile": {
+      "pageHeight": {
+        "m0": 10231,
+        "next": 10231
+      },
+      "images": "20/20",
+      "fallbacks": 0,
+      "exact": {
+        "url": "identical",
+        "title": "identical",
+        "viewport": "identical",
+        "dpr": "identical",
+        "media": "identical",
+        "pageHeight": "identical",
+        "horizontalOverflow": "identical",
+        "overflowingElements": "identical",
+        "navVisible": "identical",
+        "serviceWorker": "identical",
+        "fonts": "identical",
+        "sections": "identical",
+        "grids": "identical",
+        "images": "identical",
+        "fallbacks": "identical",
+        "typography": "identical",
+        "colors": "identical"
+      },
+      "info": {
+        "scripts": {
+          "m0": [],
+          "next": []
+        },
+        "consoleM0": [],
+        "consoleNext": [],
+        "networkFailuresM0": [],
+        "networkFailuresNext": [],
+        "imageRequestsM0": 42,
+        "imageRequestsNext": 42,
+        "remoteImageRequestsNext": []
+      }
+    }
+  },
+  "integration": {
+    "m0": {
+      "total": 129,
+      "passed": 129,
+      "failed": []
+    },
+    "next": {
+      "total": 129,
+      "passed": 129,
+      "failed": []
+    },
+    "perViewport": {
+      "desktop": "43/43",
+      "tablet": "43/43",
+      "mobile": "43/43"
+    },
+    "alphaEqual": true
+  },
+  "verification": {
+    "servedHtmlHasLocalHeroPaths": true,
+    "servedHtmlHasLocalCollectionPaths": true,
+    "servedHtmlHasTrenchLocalPath": true,
+    "servedImagesByteIdentical": "25/25"
+  },
+  "totalExactDiffs": 0
+}

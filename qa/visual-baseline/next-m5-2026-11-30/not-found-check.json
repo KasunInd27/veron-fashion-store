@@ -1,0 +1,814 @@
+{
+  "capturedAt": "2026-11-30T18:39:08.576Z",
+  "baseUrl": "http://127.0.0.1:3000",
+  "url": "/this-page-does-not-exist",
+  "viewports": {
+    "desktop": {
+      "state": {
+        "title": "Page Not Found — VÉRON",
+        "robots": "noindex",
+        "icon": "/icon.svg?icon.1bdjkgo_6qtn5.svg",
+        "eyebrow": "Error 404",
+        "h1": "This piece is not in the collection.",
+        "p": "The page you're looking for may have moved or no longer exists. Return to the flagship to continue browsing the collection.",
+        "cta": "Return to the Flagship",
+        "headerCount": 0,
+        "markHref": "/",
+        "markText": "VÉRON",
+        "markSvg": true,
+        "bodyBg": "rgb(247, 245, 240)",
+        "h1Font": "Playfair, Georgia, serif",
+        "h1Size": "56px",
+        "h1Color": "rgb(37, 37, 37)",
+        "h1Align": "center",
+        "eyebrowFont": "\"Red Hat Mono\", monospace",
+        "eyebrowColor": "rgb(127, 48, 21)",
+        "eyebrowTransform": "uppercase",
+        "pColor": "rgb(97, 94, 87)",
+        "pFont": "Poppins, sans-serif",
+        "ctaBg": "rgb(127, 48, 21)",
+        "ctaColor": "rgb(255, 255, 255)",
+        "ctaTransform": "uppercase",
+        "animations": 0,
+        "boxes": {
+          "main": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900
+          },
+          "mark": {
+            "x": 658,
+            "y": 96,
+            "w": 124,
+            "h": 34
+          },
+          "eyebrow": {
+            "x": 685,
+            "y": 312,
+            "w": 69,
+            "h": 16
+          },
+          "h1": {
+            "x": 393,
+            "y": 352,
+            "w": 653,
+            "h": 124
+          },
+          "p": {
+            "x": 393,
+            "y": 500,
+            "w": 653,
+            "h": 52
+          },
+          "cta": {
+            "x": 599,
+            "y": 576,
+            "w": 241,
+            "h": 46
+          }
+        },
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "scrollHeight": 900,
+        "innerHeight": 900,
+        "iconLigaturesVisible": 0
+      },
+      "viaCta": {
+        "clicked": true,
+        "path": "/",
+        "hero": true,
+        "featured": true,
+        "title": "VÉRON — Contemporary Fashion Flagship",
+        "h1": "Sculpted Motion, Architectural Form."
+      },
+      "viaMark": {
+        "clicked": true,
+        "path": "/",
+        "hero": true,
+        "featured": true,
+        "title": "VÉRON — Contemporary Fashion Flagship",
+        "h1": "Sculpted Motion, Architectural Form."
+      }
+    },
+    "tablet": {
+      "state": {
+        "title": "Page Not Found — VÉRON",
+        "robots": "noindex",
+        "icon": "/icon.svg?icon.1bdjkgo_6qtn5.svg",
+        "eyebrow": "Error 404",
+        "h1": "This piece is not in the collection.",
+        "p": "The page you're looking for may have moved or no longer exists. Return to the flagship to continue browsing the collection.",
+        "cta": "Return to the Flagship",
+        "headerCount": 0,
+        "markHref": "/",
+        "markText": "VÉRON",
+        "markSvg": true,
+        "bodyBg": "rgb(247, 245, 240)",
+        "h1Font": "Playfair, Georgia, serif",
+        "h1Size": "30px",
+        "h1Color": "rgb(37, 37, 37)",
+        "h1Align": "center",
+        "eyebrowFont": "\"Red Hat Mono\", monospace",
+        "eyebrowColor": "rgb(127, 48, 21)",
+        "eyebrowTransform": "uppercase",
+        "pColor": "rgb(97, 94, 87)",
+        "pFont": "Poppins, sans-serif",
+        "ctaBg": "rgb(127, 48, 21)",
+        "ctaColor": "rgb(255, 255, 255)",
+        "ctaTransform": "uppercase",
+        "animations": 0,
+        "boxes": {
+          "main": {
+            "x": 0,
+            "y": 0,
+            "w": 768,
+            "h": 1024
+          },
+          "mark": {
+            "x": 322,
+            "y": 32,
+            "w": 124,
+            "h": 34
+          },
+          "eyebrow": {
+            "x": 349,
+            "y": 418,
+            "w": 69,
+            "h": 16
+          },
+          "h1": {
+            "x": 184,
+            "y": 458,
+            "w": 399,
+            "h": 36
+          },
+          "p": {
+            "x": 57,
+            "y": 518,
+            "w": 653,
+            "h": 52
+          },
+          "cta": {
+            "x": 263,
+            "y": 594,
+            "w": 241,
+            "h": 46
+          }
+        },
+        "scrollWidth": 768,
+        "innerWidth": 768,
+        "scrollHeight": 1024,
+        "innerHeight": 1024,
+        "iconLigaturesVisible": 0
+      },
+      "viaCta": {
+        "clicked": true,
+        "path": "/",
+        "hero": true,
+        "featured": true,
+        "title": "VÉRON — Contemporary Fashion Flagship",
+        "h1": "Sculpted Motion, Architectural Form."
+      },
+      "viaMark": {
+        "clicked": true,
+        "path": "/",
+        "hero": true,
+        "featured": true,
+        "title": "VÉRON — Contemporary Fashion Flagship",
+        "h1": "Sculpted Motion, Architectural Form."
+      }
+    },
+    "mobile": {
+      "state": {
+        "title": "Page Not Found — VÉRON",
+        "robots": "noindex",
+        "icon": "/icon.svg?icon.1bdjkgo_6qtn5.svg",
+        "eyebrow": "Error 404",
+        "h1": "This piece is not in the collection.",
+        "p": "The page you're looking for may have moved or no longer exists. Return to the flagship to continue browsing the collection.",
+        "cta": "Return to the Flagship",
+        "headerCount": 0,
+        "markHref": "/",
+        "markText": "VÉRON",
+        "markSvg": true,
+        "bodyBg": "rgb(247, 245, 240)",
+        "h1Font": "Playfair, Georgia, serif",
+        "h1Size": "30px",
+        "h1Color": "rgb(37, 37, 37)",
+        "h1Align": "center",
+        "eyebrowFont": "\"Red Hat Mono\", monospace",
+        "eyebrowColor": "rgb(127, 48, 21)",
+        "eyebrowTransform": "uppercase",
+        "pColor": "rgb(97, 94, 87)",
+        "pFont": "Poppins, sans-serif",
+        "ctaBg": "rgb(127, 48, 21)",
+        "ctaColor": "rgb(255, 255, 255)",
+        "ctaTransform": "uppercase",
+        "animations": 0,
+        "boxes": {
+          "main": {
+            "x": 0,
+            "y": 0,
+            "w": 375,
+            "h": 812
+          },
+          "mark": {
+            "x": 125,
+            "y": 32,
+            "w": 124,
+            "h": 34
+          },
+          "eyebrow": {
+            "x": 153,
+            "y": 268,
+            "w": 69,
+            "h": 16
+          },
+          "h1": {
+            "x": 24,
+            "y": 308,
+            "w": 327,
+            "h": 72
+          },
+          "p": {
+            "x": 24,
+            "y": 404,
+            "w": 327,
+            "h": 104
+          },
+          "cta": {
+            "x": 67,
+            "y": 532,
+            "w": 241,
+            "h": 46
+          }
+        },
+        "scrollWidth": 375,
+        "innerWidth": 375,
+        "scrollHeight": 812,
+        "innerHeight": 812,
+        "iconLigaturesVisible": 0
+      },
+      "viaCta": {
+        "clicked": true,
+        "path": "/",
+        "hero": true,
+        "featured": true,
+        "title": "VÉRON — Contemporary Fashion Flagship",
+        "h1": "Sculpted Motion, Architectural Form."
+      },
+      "viaMark": {
+        "clicked": true,
+        "path": "/",
+        "hero": true,
+        "featured": true,
+        "title": "VÉRON — Contemporary Fashion Flagship",
+        "h1": "Sculpted Motion, Architectural Form."
+      }
+    }
+  },
+  "summary": {
+    "total": 51,
+    "passed": 51
+  },
+  "checks": [
+    {
+      "viewport": "desktop",
+      "name": "nonexistent URL returns HTTP 404",
+      "ok": true,
+      "docStatus": [
+        {
+          "url": "http://127.0.0.1:3000/this-page-does-not-exist",
+          "status": 404
+        }
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "name": "title and noindex",
+      "ok": true,
+      "title": "Page Not Found — VÉRON",
+      "robots": "noindex"
+    },
+    {
+      "viewport": "desktop",
+      "name": "favicon link present",
+      "ok": true,
+      "icon": "/icon.svg?icon.1bdjkgo_6qtn5.svg"
+    },
+    {
+      "viewport": "desktop",
+      "name": "approved copy (eyebrow, heading, text, CTA)",
+      "ok": true,
+      "eyebrow": "Error 404",
+      "h1": "This piece is not in the collection.",
+      "p": "The page you're looking for may have moved or no longer exists. Return to the flagship to continue browsing the collection.",
+      "cta": "Return to the Flagship"
+    },
+    {
+      "viewport": "desktop",
+      "name": "brand mark + wordmark link to /",
+      "ok": true,
+      "markHref": "/",
+      "markText": "VÉRON"
+    },
+    {
+      "viewport": "desktop",
+      "name": "no header / nav / footer",
+      "ok": true,
+      "headerCount": 0
+    },
+    {
+      "viewport": "desktop",
+      "name": "tokens: surface #F7F5F0, Playfair heading #252525, Red Hat Mono eyebrow in primary, Poppins copy",
+      "ok": true,
+      "bodyBg": "rgb(247, 245, 240)",
+      "h1Font": "Playfair, Georgia, serif",
+      "h1Color": "rgb(37, 37, 37)",
+      "eyebrowFont": "\"Red Hat Mono\", monospace",
+      "eyebrowColor": "rgb(127, 48, 21)",
+      "pFont": "Poppins, sans-serif"
+    },
+    {
+      "viewport": "desktop",
+      "name": "CTA uses the primary button style",
+      "ok": true,
+      "ctaBg": "rgb(127, 48, 21)",
+      "ctaColor": "rgb(255, 255, 255)"
+    },
+    {
+      "viewport": "desktop",
+      "name": "no running animations",
+      "ok": true,
+      "animations": 0
+    },
+    {
+      "viewport": "desktop",
+      "name": "no horizontal overflow",
+      "ok": true,
+      "scrollWidth": 1440,
+      "innerWidth": 1440
+    },
+    {
+      "viewport": "desktop",
+      "name": "content fits the viewport (no vertical scroll)",
+      "ok": true,
+      "scrollHeight": 900,
+      "innerHeight": 900
+    },
+    {
+      "viewport": "desktop",
+      "name": "all content boxes inside the viewport width",
+      "ok": true,
+      "boxes": {
+        "main": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900
+        },
+        "mark": {
+          "x": 658,
+          "y": 96,
+          "w": 124,
+          "h": 34
+        },
+        "eyebrow": {
+          "x": 685,
+          "y": 312,
+          "w": 69,
+          "h": 16
+        },
+        "h1": {
+          "x": 393,
+          "y": 352,
+          "w": 653,
+          "h": 124
+        },
+        "p": {
+          "x": 393,
+          "y": 500,
+          "w": 653,
+          "h": 52
+        },
+        "cta": {
+          "x": 599,
+          "y": 576,
+          "w": 241,
+          "h": 46
+        }
+      }
+    },
+    {
+      "viewport": "desktop",
+      "name": "no console errors, exceptions or hydration warnings",
+      "ok": true,
+      "consoleMsgs": [
+        {
+          "type": "log-error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "url": "http://127.0.0.1:3000/this-page-does-not-exist"
+        }
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "name": "no failed subresource requests",
+      "ok": true,
+      "netFailures": []
+    },
+    {
+      "viewport": "desktop",
+      "name": "CTA \"Return to the Flagship\" navigates to the storefront",
+      "ok": true,
+      "clicked": true,
+      "path": "/",
+      "hero": true,
+      "featured": true,
+      "title": "VÉRON — Contemporary Fashion Flagship",
+      "h1": "Sculpted Motion, Architectural Form."
+    },
+    {
+      "viewport": "desktop",
+      "name": "brand wordmark navigates to the storefront",
+      "ok": true,
+      "clicked": true,
+      "path": "/",
+      "hero": true,
+      "featured": true,
+      "title": "VÉRON — Contemporary Fashion Flagship",
+      "h1": "Sculpted Motion, Architectural Form."
+    },
+    {
+      "viewport": "desktop",
+      "name": "no console errors after client-side navigation home",
+      "ok": true,
+      "consoleMsgs": [
+        {
+          "type": "log-error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "url": "http://127.0.0.1:3000/this-page-does-not-exist"
+        }
+      ]
+    },
+    {
+      "viewport": "tablet",
+      "name": "nonexistent URL returns HTTP 404",
+      "ok": true,
+      "docStatus": [
+        {
+          "url": "http://127.0.0.1:3000/this-page-does-not-exist",
+          "status": 404
+        }
+      ]
+    },
+    {
+      "viewport": "tablet",
+      "name": "title and noindex",
+      "ok": true,
+      "title": "Page Not Found — VÉRON",
+      "robots": "noindex"
+    },
+    {
+      "viewport": "tablet",
+      "name": "favicon link present",
+      "ok": true,
+      "icon": "/icon.svg?icon.1bdjkgo_6qtn5.svg"
+    },
+    {
+      "viewport": "tablet",
+      "name": "approved copy (eyebrow, heading, text, CTA)",
+      "ok": true,
+      "eyebrow": "Error 404",
+      "h1": "This piece is not in the collection.",
+      "p": "The page you're looking for may have moved or no longer exists. Return to the flagship to continue browsing the collection.",
+      "cta": "Return to the Flagship"
+    },
+    {
+      "viewport": "tablet",
+      "name": "brand mark + wordmark link to /",
+      "ok": true,
+      "markHref": "/",
+      "markText": "VÉRON"
+    },
+    {
+      "viewport": "tablet",
+      "name": "no header / nav / footer",
+      "ok": true,
+      "headerCount": 0
+    },
+    {
+      "viewport": "tablet",
+      "name": "tokens: surface #F7F5F0, Playfair heading #252525, Red Hat Mono eyebrow in primary, Poppins copy",
+      "ok": true,
+      "bodyBg": "rgb(247, 245, 240)",
+      "h1Font": "Playfair, Georgia, serif",
+      "h1Color": "rgb(37, 37, 37)",
+      "eyebrowFont": "\"Red Hat Mono\", monospace",
+      "eyebrowColor": "rgb(127, 48, 21)",
+      "pFont": "Poppins, sans-serif"
+    },
+    {
+      "viewport": "tablet",
+      "name": "CTA uses the primary button style",
+      "ok": true,
+      "ctaBg": "rgb(127, 48, 21)",
+      "ctaColor": "rgb(255, 255, 255)"
+    },
+    {
+      "viewport": "tablet",
+      "name": "no running animations",
+      "ok": true,
+      "animations": 0
+    },
+    {
+      "viewport": "tablet",
+      "name": "no horizontal overflow",
+      "ok": true,
+      "scrollWidth": 768,
+      "innerWidth": 768
+    },
+    {
+      "viewport": "tablet",
+      "name": "content fits the viewport (no vertical scroll)",
+      "ok": true,
+      "scrollHeight": 1024,
+      "innerHeight": 1024
+    },
+    {
+      "viewport": "tablet",
+      "name": "all content boxes inside the viewport width",
+      "ok": true,
+      "boxes": {
+        "main": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 1024
+        },
+        "mark": {
+          "x": 322,
+          "y": 32,
+          "w": 124,
+          "h": 34
+        },
+        "eyebrow": {
+          "x": 349,
+          "y": 418,
+          "w": 69,
+          "h": 16
+        },
+        "h1": {
+          "x": 184,
+          "y": 458,
+          "w": 399,
+          "h": 36
+        },
+        "p": {
+          "x": 57,
+          "y": 518,
+          "w": 653,
+          "h": 52
+        },
+        "cta": {
+          "x": 263,
+          "y": 594,
+          "w": 241,
+          "h": 46
+        }
+      }
+    },
+    {
+      "viewport": "tablet",
+      "name": "no console errors, exceptions or hydration warnings",
+      "ok": true,
+      "consoleMsgs": [
+        {
+          "type": "log-error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "url": "http://127.0.0.1:3000/this-page-does-not-exist"
+        }
+      ]
+    },
+    {
+      "viewport": "tablet",
+      "name": "no failed subresource requests",
+      "ok": true,
+      "netFailures": []
+    },
+    {
+      "viewport": "tablet",
+      "name": "CTA \"Return to the Flagship\" navigates to the storefront",
+      "ok": true,
+      "clicked": true,
+      "path": "/",
+      "hero": true,
+      "featured": true,
+      "title": "VÉRON — Contemporary Fashion Flagship",
+      "h1": "Sculpted Motion, Architectural Form."
+    },
+    {
+      "viewport": "tablet",
+      "name": "brand wordmark navigates to the storefront",
+      "ok": true,
+      "clicked": true,
+      "path": "/",
+      "hero": true,
+      "featured": true,
+      "title": "VÉRON — Contemporary Fashion Flagship",
+      "h1": "Sculpted Motion, Architectural Form."
+    },
+    {
+      "viewport": "tablet",
+      "name": "no console errors after client-side navigation home",
+      "ok": true,
+      "consoleMsgs": [
+        {
+          "type": "log-error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "url": "http://127.0.0.1:3000/this-page-does-not-exist"
+        }
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "name": "nonexistent URL returns HTTP 404",
+      "ok": true,
+      "docStatus": [
+        {
+          "url": "http://127.0.0.1:3000/this-page-does-not-exist",
+          "status": 404
+        }
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "name": "title and noindex",
+      "ok": true,
+      "title": "Page Not Found — VÉRON",
+      "robots": "noindex"
+    },
+    {
+      "viewport": "mobile",
+      "name": "favicon link present",
+      "ok": true,
+      "icon": "/icon.svg?icon.1bdjkgo_6qtn5.svg"
+    },
+    {
+      "viewport": "mobile",
+      "name": "approved copy (eyebrow, heading, text, CTA)",
+      "ok": true,
+      "eyebrow": "Error 404",
+      "h1": "This piece is not in the collection.",
+      "p": "The page you're looking for may have moved or no longer exists. Return to the flagship to continue browsing the collection.",
+      "cta": "Return to the Flagship"
+    },
+    {
+      "viewport": "mobile",
+      "name": "brand mark + wordmark link to /",
+      "ok": true,
+      "markHref": "/",
+      "markText": "VÉRON"
+    },
+    {
+      "viewport": "mobile",
+      "name": "no header / nav / footer",
+      "ok": true,
+      "headerCount": 0
+    },
+    {
+      "viewport": "mobile",
+      "name": "tokens: surface #F7F5F0, Playfair heading #252525, Red Hat Mono eyebrow in primary, Poppins copy",
+      "ok": true,
+      "bodyBg": "rgb(247, 245, 240)",
+      "h1Font": "Playfair, Georgia, serif",
+      "h1Color": "rgb(37, 37, 37)",
+      "eyebrowFont": "\"Red Hat Mono\", monospace",
+      "eyebrowColor": "rgb(127, 48, 21)",
+      "pFont": "Poppins, sans-serif"
+    },
+    {
+      "viewport": "mobile",
+      "name": "CTA uses the primary button style",
+      "ok": true,
+      "ctaBg": "rgb(127, 48, 21)",
+      "ctaColor": "rgb(255, 255, 255)"
+    },
+    {
+      "viewport": "mobile",
+      "name": "no running animations",
+      "ok": true,
+      "animations": 0
+    },
+    {
+      "viewport": "mobile",
+      "name": "no horizontal overflow",
+      "ok": true,
+      "scrollWidth": 375,
+      "innerWidth": 375
+    },
+    {
+      "viewport": "mobile",
+      "name": "content fits the viewport (no vertical scroll)",
+      "ok": true,
+      "scrollHeight": 812,
+      "innerHeight": 812
+    },
+    {
+      "viewport": "mobile",
+      "name": "all content boxes inside the viewport width",
+      "ok": true,
+      "boxes": {
+        "main": {
+          "x": 0,
+          "y": 0,
+          "w": 375,
+          "h": 812
+        },
+        "mark": {
+          "x": 125,
+          "y": 32,
+          "w": 124,
+          "h": 34
+        },
+        "eyebrow": {
+          "x": 153,
+          "y": 268,
+          "w": 69,
+          "h": 16
+        },
+        "h1": {
+          "x": 24,
+          "y": 308,
+          "w": 327,
+          "h": 72
+        },
+        "p": {
+          "x": 24,
+          "y": 404,
+          "w": 327,
+          "h": 104
+        },
+        "cta": {
+          "x": 67,
+          "y": 532,
+          "w": 241,
+          "h": 46
+        }
+      }
+    },
+    {
+      "viewport": "mobile",
+      "name": "no console errors, exceptions or hydration warnings",
+      "ok": true,
+      "consoleMsgs": [
+        {
+          "type": "log-error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "url": "http://127.0.0.1:3000/this-page-does-not-exist"
+        }
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "name": "no failed subresource requests",
+      "ok": true,
+      "netFailures": []
+    },
+    {
+      "viewport": "mobile",
+      "name": "CTA \"Return to the Flagship\" navigates to the storefront",
+      "ok": true,
+      "clicked": true,
+      "path": "/",
+      "hero": true,
+      "featured": true,
+      "title": "VÉRON — Contemporary Fashion Flagship",
+      "h1": "Sculpted Motion, Architectural Form."
+    },
+    {
+      "viewport": "mobile",
+      "name": "brand wordmark navigates to the storefront",
+      "ok": true,
+      "clicked": true,
+      "path": "/",
+      "hero": true,
+      "featured": true,
+      "title": "VÉRON — Contemporary Fashion Flagship",
+      "h1": "Sculpted Motion, Architectural Form."
+    },
+    {
+      "viewport": "mobile",
+      "name": "no console errors after client-side navigation home",
+      "ok": true,
+      "consoleMsgs": [
+        {
+          "type": "log-error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "url": "http://127.0.0.1:3000/this-page-does-not-exist"
+        }
+      ]
+    }
+  ]
+}

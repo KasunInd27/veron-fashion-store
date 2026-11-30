@@ -1,3 +1,5 @@
+'use client';
+
 import { useState } from 'react';
 import { COLLECTION_IMAGES, MATERIAL_FINISHES } from '../data/veronData';
 import { ResilientImage } from './ResilientImage';
